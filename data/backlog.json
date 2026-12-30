@@ -1,0 +1,447 @@
+{
+ "english": [
+  {
+   "id": "B01",
+   "format": "mistake",
+   "opening": "You point the gun too early. The fish leaves before the shot.",
+   "learns": "Why early aiming changes what the fish does",
+   "species": "orata",
+   "mechanic": "early_aim",
+   "claims": [
+    "C14",
+    "C16"
+   ],
+   "used": null
+  },
+  {
+   "id": "B02",
+   "format": "mistake",
+   "opening": "The seabream does not run from your gun. It runs from your eyes.",
+   "learns": "Look past the fish",
+   "species": "sarago",
+   "mechanic": "eye_contact",
+   "claims": [
+    "C15",
+    "C01"
+   ],
+   "used": null
+  },
+  {
+   "id": "B03",
+   "format": "mistake",
+   "opening": "You shot when it was facing you. That is why you missed.",
+   "learns": "A fish that faces you is a narrow target",
+   "species": "sarago",
+   "mechanic": "angle",
+   "claims": [
+    "C12"
+   ],
+   "used": null
+  },
+  {
+   "id": "B04",
+   "format": "mistake",
+   "opening": "You hesitated. The fish did not.",
+   "learns": "Side-on and in range is the moment",
+   "species": "orata",
+   "mechanic": "late_shot",
+   "claims": [
+    "C12",
+    "C06"
+   ],
+   "used": null
+  },
+  {
+   "id": "B05",
+   "format": "mistake",
+   "opening": "You dived straight on top of it. It was gone before you landed.",
+   "learns": "Go down beside it, arrive low",
+   "species": "sarago",
+   "mechanic": "dive_on_top",
+   "needs_art": "diver descending",
+   "claims": [
+    "C13"
+   ],
+   "used": null
+  },
+  {
+   "id": "B06",
+   "format": "mistake",
+   "opening": "You moved at the very last second.",
+   "learns": "The last movement costs you the fish",
+   "species": "dentice",
+   "mechanic": "late_movement",
+   "claims": [
+    "C16"
+   ],
+   "used": null
+  },
+  {
+   "id": "B07",
+   "format": "mistake",
+   "opening": "You shot into the school. You hit nothing.",
+   "learns": "Pick one fish and stay on it",
+   "species": "sarago",
+   "mechanic": "school",
+   "note": "Check the claim with a diver first",
+   "used": null
+  },
+  {
+   "id": "B08",
+   "format": "mistake",
+   "opening": "You shot from above. The spear glanced off.",
+   "learns": "Shot angle and why level is better",
+   "species": "sarago",
+   "mechanic": "shot_from_above",
+   "needs_art": "view from above",
+   "used": null
+  },
+  {
+   "id": "B09",
+   "format": "mistake",
+   "opening": "You grabbed the spear. That is when it tore off.",
+   "learns": "Let the line do the work",
+   "species": "dentice",
+   "mechanic": "grab_shaft",
+   "needs_art": "hands on the shaft",
+   "claims": [
+    "C05"
+   ],
+   "used": null
+  },
+  {
+   "id": "B10",
+   "format": "mistake",
+   "opening": "Three things scare every seabream. You do at least one.",
+   "learns": "Diving on top, staring, chasing",
+   "species": "sarago",
+   "mechanic": "three_mistakes",
+   "claims": [
+    "C02",
+    "C13",
+    "C15"
+   ],
+   "used": null
+  },
+  {
+   "id": "B11",
+   "format": "decision",
+   "opening": "That fish is too small. You already know it.",
+   "learns": "Leaving a fish is also a decision",
+   "species": "sarago",
+   "mechanic": "undersized",
+   "claims": [
+    "C18"
+   ],
+   "note": "Use fish_cm around 16. No legal size without an official source",
+   "used": null
+  },
+  {
+   "id": "B12",
+   "format": "decision",
+   "opening": "The fish is perfect. What is behind it is not.",
+   "learns": "Never shoot when you cannot see your buddy",
+   "species": "orata",
+   "mechanic": "buddy_behind",
+   "claims": [
+    "C17"
+   ],
+   "used": null
+  },
+  {
+   "id": "B13",
+   "format": "decision",
+   "opening": "It comes back. This time it is closer.",
+   "learns": "The second pass",
+   "species": "dentice",
+   "mechanic": "second_pass",
+   "claims": [
+    "C08",
+    "C12"
+   ],
+   "used": null
+  },
+  {
+   "id": "B14",
+   "format": "decision",
+   "opening": "You can barely see it. So it is closer than you think, or further.",
+   "learns": "Judging range in bad visibility",
+   "species": "orata",
+   "mechanic": "low_visibility",
+   "claims": [
+    "C19"
+   ],
+   "used": null
+  },
+  {
+   "id": "B15",
+   "format": "decision",
+   "opening": "The current moves you. Not the fish.",
+   "learns": "Shoot, wait or leave in current",
+   "species": "dentice",
+   "mechanic": "current",
+   "claims": [
+    "C20"
+   ],
+   "used": null
+  },
+  {
+   "id": "B16",
+   "format": "decision",
+   "opening": "Two fish. One is facing you, one is not.",
+   "learns": "Choose the right target",
+   "species": "sarago",
+   "mechanic": "two_fish",
+   "needs_art": "second fish in the scene",
+   "claims": [
+    "C12"
+   ],
+   "used": null
+  },
+  {
+   "id": "B17",
+   "format": "decision",
+   "opening": "It stops at five metres. And it stays there.",
+   "learns": "Patience when a fish will not come closer",
+   "species": "orata",
+   "mechanic": "out_of_range",
+   "claims": [
+    "C06",
+    "C03"
+   ],
+   "used": null
+  },
+  {
+   "id": "B18",
+   "format": "decision",
+   "opening": "You feel great. That is the problem.",
+   "learns": "One more ambush at the end of a dive",
+   "species": "dentice",
+   "mechanic": "feeling_great",
+   "claims": [
+    "C10",
+    "C11"
+   ],
+   "note": "A freediving instructor reads this one",
+   "used": null
+  },
+  {
+   "id": "B19",
+   "format": "decision",
+   "opening": "You cannot see your buddy. You still look at the fish.",
+   "learns": "Contact first, fish second",
+   "species": "sarago",
+   "mechanic": "lost_contact",
+   "claims": [
+    "C11",
+    "C17"
+   ],
+   "note": "Decision only. No rescue steps",
+   "used": null
+  },
+  {
+   "id": "B20",
+   "format": "decision",
+   "opening": "You just came up. The fish is right below you.",
+   "learns": "Surface interval before the next dive",
+   "species": "orata",
+   "mechanic": "surface_interval",
+   "needs_art": "diver at the surface looking down",
+   "claims": [
+    "C10"
+   ],
+   "note": "No numbers for the interval without a course source",
+   "used": null
+  },
+  {
+   "id": "B21",
+   "format": "decision",
+   "opening": "You hear a boat. You are about to surface.",
+   "learns": "Float, look up, listen",
+   "species": "dentice",
+   "mechanic": "boat",
+   "needs_art": "boat and float",
+   "note": "A freediving instructor reads this one",
+   "used": null
+  },
+  {
+   "id": "B22",
+   "format": "decision",
+   "opening": "The grouper in the hole is not an easy shot.",
+   "learns": "Behaviour, size, restraint, rules",
+   "species": "cernia",
+   "mechanic": "hole",
+   "needs_art": "grouper and hole",
+   "note": "Protected or restricted in places. Official source needed",
+   "used": null
+  },
+  {
+   "id": "B23",
+   "format": "habitat",
+   "opening": "The sea bass is not in the foam. It is on the edge.",
+   "learns": "Reading foam and current",
+   "species": "spigola",
+   "mechanic": "foam_edge",
+   "needs_art": "sea bass, foam line",
+   "used": null
+  },
+  {
+   "id": "B24",
+   "format": "habitat",
+   "opening": "One posidonia meadow, three edges, three different fish.",
+   "learns": "Reading habitat without burning a spot",
+   "species": "sarago",
+   "mechanic": "posidonia",
+   "needs_art": "posidonia meadow",
+   "used": null
+  },
+  {
+   "id": "B25",
+   "format": "habitat",
+   "opening": "In winter the gilthead does not disappear. It moves.",
+   "learns": "Seasonal movement and depth",
+   "species": "orata",
+   "mechanic": "winter",
+   "needs_art": "deep sand edge",
+   "note": "Needs a scientific source",
+   "used": null
+  },
+  {
+   "id": "B26",
+   "format": "habitat",
+   "opening": "After a storm you dive the wrong place.",
+   "learns": "What changes, without promising fish",
+   "species": "sarago",
+   "mechanic": "after_storm",
+   "needs_art": "sand clouds, river mouth",
+   "note": "Can start as a haze scene",
+   "used": null
+  },
+  {
+   "id": "B27",
+   "format": "identity",
+   "opening": "Don't chase the fish. You will lose.",
+   "learns": "Hole hunter or ambush hunter",
+   "species": "sarago",
+   "mechanic": "styles",
+   "needs_art": "hole with fish",
+   "used": null
+  },
+  {
+   "id": "B28",
+   "format": "identity",
+   "opening": "A 75 is not a small gun. It is a different way of hunting.",
+   "learns": "Gun length and style",
+   "species": "sarago",
+   "mechanic": "gun_length",
+   "needs_art": "two guns side by side",
+   "used": null
+  },
+  {
+   "id": "B29",
+   "format": "identity",
+   "opening": "You lie still. Or you move slowly. Never both.",
+   "learns": "Aspetto and agguato",
+   "species": "orata",
+   "mechanic": "aspetto_agguato",
+   "needs_art": "diver moving along rock",
+   "used": null
+  },
+  {
+   "id": "B30",
+   "format": "technique",
+   "opening": "One of these duck dives looks smooth, and it ruins the hunt.",
+   "learns": "Three duck dives",
+   "species": "sarago",
+   "mechanic": "duck_dive",
+   "needs_art": "duck dive at the surface",
+   "used": null
+  },
+  {
+   "id": "B31",
+   "format": "technique",
+   "opening": "Gun too high, gun too low. Only one hides you.",
+   "learns": "Gun position while waiting",
+   "species": "dentice",
+   "mechanic": "gun_height",
+   "claims": [
+    "C14"
+   ],
+   "note": "Possible now with side shots",
+   "used": null
+  },
+  {
+   "id": "B32",
+   "format": "community",
+   "opening": "Last week most of you said wait. Some of you disagreed.",
+   "learns": "The best argument from the comments, animated",
+   "species": "orata",
+   "mechanic": "voted",
+   "note": "From the first real comments",
+   "used": null
+  }
+ ],
+ "italian_first_twelve": [
+  {
+   "format": "mistake",
+   "opening": "Insegui l'orata. Per questo scappa.",
+   "structure_from": "SL-001"
+  },
+  {
+   "format": "mistake",
+   "opening": "Punti il fucile troppo presto.",
+   "structure_from": "B01"
+  },
+  {
+   "format": "mistake",
+   "opening": "Il sarago non scappa dal fucile. Scappa dai tuoi occhi.",
+   "structure_from": "B02"
+  },
+  {
+   "format": "mistake",
+   "opening": "Hai colpito il pesce. Poi hai tirato troppo presto.",
+   "structure_from": "SL-002"
+  },
+  {
+   "format": "habitat",
+   "opening": "La spigola non sta nel bianco. Sta sul bordo.",
+   "structure_from": "B23"
+  },
+  {
+   "format": "habitat",
+   "opening": "Una posidonia, tre bordi, tre pesci diversi.",
+   "structure_from": "B24"
+  },
+  {
+   "format": "habitat",
+   "opening": "In inverno l'orata non sparisce. Cambia posto.",
+   "structure_from": "B25"
+  },
+  {
+   "format": "decision",
+   "opening": "Il dentice ti ha visto prima che tu veda lui.",
+   "structure_from": "SL-003"
+  },
+  {
+   "format": "decision",
+   "opening": "La cernia in tana non è un tiro facile.",
+   "structure_from": "B22"
+  },
+  {
+   "format": "decision",
+   "opening": "Il pesce ti guarda. Sparare ora è l'errore.",
+   "structure_from": "B03"
+  },
+  {
+   "format": "decision",
+   "opening": "Il tuo compagno è sotto. Tu guardi ancora il pesce.",
+   "structure_from": "B19"
+  },
+  {
+   "format": "identity",
+   "opening": "Un fucile da 75 non è un fucile piccolo. È un altro modo di cacciare.",
+   "structure_from": "B28"
+  }
+ ],
+ "italian_note": "Openings from the strategy. An Italian spearfisher checks language, species, law and safety before anything is posted. The strategy asks for thirty local ideas before launch."
+}

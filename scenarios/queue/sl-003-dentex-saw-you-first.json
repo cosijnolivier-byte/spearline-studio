@@ -1,0 +1,245 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-003",
+ "slug": "dentex-saw-you-first",
+ "title": "The dentex saw you first",
+ "format": "decision",
+ "topic": "species_behaviour",
+ "hook": "fish_reacts",
+ "mechanic": "range",
+ "species": "dentice",
+ "fish_cm": 60,
+ "habitat": "rocky reef",
+ "country": null,
+ "options": [
+  "SHOOT",
+  "WAIT",
+  "SWIM AT IT"
+ ],
+ "answer": "B",
+ "cover_text": "The dentex *saw you first*",
+ "env": {
+  "haze": 0.12
+ },
+ "shots": [
+  {
+   "type": "stare",
+   "meters": 7,
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "half_turn"
+    },
+    {
+     "at": "p1+1.0",
+     "do": "leave",
+     "meters": 9,
+     "over": 2
+    }
+   ],
+   "say": [
+    {
+     "v": "The dentex saw you",
+     "s": "The dentex saw you"
+    },
+    {
+     "v": "before you saw it.",
+     "s": "*before* you saw it."
+    }
+   ],
+   "tail": 1.1
+  },
+  {
+   "type": "side",
+   "meters": 6,
+   "pose": "side",
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    },
+    {
+     "at": "p1",
+     "do": "aim_hard"
+    }
+   ],
+   "fish": [
+    {
+     "at": "p2-0.1",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "You lifted your head.",
+     "s": "You lifted your head"
+    },
+    {
+     "v": "You moved the gun.",
+     "s": "You moved the gun"
+    },
+    {
+     "v": "That was enough.",
+     "s": "*That was enough.*"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "rewind": true,
+   "meters": 8,
+   "pose": "side",
+   "range": true,
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "come_to",
+     "meters": 6.5,
+     "over": 3
+    }
+   ],
+   "lead": 1.0,
+   "say": [
+    {
+     "v": "Again. This time, you are part of the rock.",
+     "s": "This time, you are *part of the rock*"
+    },
+    {
+     "v": "Dentex rarely swim straight at you. They pass, and they look.",
+     "s": "They *pass*, and they *look*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 7.5,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.1,
+     "do": "come_to",
+     "meters": 6,
+     "over": 2.6
+    }
+   ],
+   "freeze": "p1-0.1",
+   "options_at": "p1",
+   "prompt_at": "p1+1.3",
+   "say": [
+    {
+     "v": "Side-on. Six metres. A fish you dream about.",
+     "s": "Side-on. *6 metres.*\nA dream fish."
+    },
+    {
+     "v": "What do you do?",
+     "s": ""
+    }
+   ],
+   "min": 7.0
+  },
+  {
+   "type": "pov",
+   "gun": "low",
+   "fish": "hold",
+   "options_at": 0,
+   "mark_at": 0.2,
+   "lead": 0.5,
+   "say": [
+    {
+     "v": "You wait.",
+     "s": ""
+    },
+    {
+     "v": "From six metres you will probably miss. Or worse, you wound it.",
+     "s": "At 6 metres you miss. Or you *wound* it."
+    },
+    {
+     "v": "That fish deserves a better shot.",
+     "s": "It deserves a *better shot*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.1,
+     "do": "face"
+    },
+    {
+     "at": 1.2,
+     "do": "come_to",
+     "meters": 3.5,
+     "over": 4.2
+    },
+    {
+     "at": "p2",
+     "do": "side_on"
+    }
+   ],
+   "say": [
+    {
+     "v": "It may come closer. It may never come back.",
+     "s": "It may come closer.\nIt may *never* come back."
+    },
+    {
+     "v": "That is the price of hunting dentex.",
+     "s": "That is *the price*"
+    },
+    {
+     "v": "But this one turns.",
+     "s": "But this one *turns*"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "type": "fire",
+   "meters": 3.5,
+   "pose": "side",
+   "gun": "aim",
+   "fish": "hold",
+   "fire": "p1",
+   "say": [
+    {
+     "v": "Three and a half metres.",
+     "s": "3.5 metres."
+    },
+    {
+     "v": "Now.",
+     "s": "*Now.*"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "type": "surface",
+   "say": [
+    {
+     "v": "Patience first. Then the shot.",
+     "s": "Patience first.\nThen the shot."
+    },
+    {
+     "v": "This is Spearline. Does a dentex give you a second chance where you dive?",
+     "s": "Does a dentex give you a second chance?"
+    }
+   ],
+   "tail": 1.0
+  }
+ ],
+ "caption": "The dentex saw you before you saw it.\n\nStay part of the rock.\nLet it pass and look.\nToo far is too far, even for a dream fish.\n\nTell us if it is different where you dive. Send this to the buddy who shoots from too far.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nDoes a dentex give you a second chance?\n\n#spearfishing #freediving #dentex #dentice #spearline",
+ "pinned_comment": "Experienced divers: how close does dentex come in your area, and at what depth?",
+ "claims": [
+  "C06",
+  "C07",
+  "C08"
+ ],
+ "sources": [
+  "Dentex behaviour and practical range are practice knowledge. Have a diver confirm: 'rarely swim straight at you' and 'from six metres you will probably miss'."
+ ]
+}

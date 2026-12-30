@@ -1,0 +1,99 @@
+{
+  "channel": {
+    "name": "Spearline",
+    "timezone": "Europe/Amsterdam",
+    "ai_label": true,
+    "say_brand_at_end": true
+  },
+  "accounts": {
+    "spearline": {
+      "active": true,
+      "handle": "@spearline.app",
+      "metricool_brand": "spearline.app",
+      "language": "en",
+      "per_day": 2,
+      "slots": [
+        "12:30",
+        "19:00"
+      ],
+      "voice_id": "PASTE_ELEVENLABS_VOICE_ID",
+      "auditor": "PASTE_NAME",
+      "review_first": 6,
+      "hashtags": [
+        "#spearfishing",
+        "#freediving",
+        "#pescasub",
+        "#spearline"
+      ]
+    },
+    "spearline.it": {
+      "active": false,
+      "handle": "@spearline.it",
+      "metricool_brand": "",
+      "language": "it",
+      "per_day": 1,
+      "slots": [
+        "18:30"
+      ],
+      "voice_id": "",
+      "auditor": "",
+      "review_first": 10,
+      "hashtags": [
+        "#pescasub",
+        "#pescasubacquea",
+        "#apnea",
+        "#spearline"
+      ]
+    }
+  },
+  "voice": {
+    "model": "eleven_flash_v2_5",
+    "settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.8,
+      "style": 0.0,
+      "speed": 1.0
+    },
+    "draft_voice": "george"
+  },
+  "video": {
+    "aim_seconds": [
+      50,
+      65
+    ],
+    "allow_seconds": [
+      40,
+      75
+    ]
+  },
+  "formats": {
+    "launch": [
+      "mistake",
+      "decision",
+      "habitat"
+    ],
+    "next_to_test": [
+      "identity",
+      "technique",
+      "community"
+    ],
+    "needs_new_art": [
+      "habitat",
+      "identity",
+      "technique"
+    ]
+  },
+  "learning": {
+    "judge_after_hours": 72,
+    "hit": 1.5,
+    "normal": 1.0,
+    "heavy_miss": 0.5,
+    "pause_days": 14,
+    "sequel_within_days": 5,
+    "min_posts_for_a_median": 5
+  },
+  "hosting": {
+    "base_url": "https://cosijnolivier-byte.github.io/spearline-studio",
+    "keep_days": 8
+  }
+}

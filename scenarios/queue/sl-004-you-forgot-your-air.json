@@ -1,0 +1,180 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-004",
+ "slug": "you-forgot-your-air",
+ "title": "You see the fish, you forgot your air",
+ "format": "decision",
+ "topic": "safety",
+ "hook": "danger_first",
+ "mechanic": "air",
+ "species": "dentice",
+ "fish_cm": 65,
+ "habitat": "rocky reef",
+ "country": null,
+ "options": [
+  "SHOOT",
+  "WAIT",
+  "GO UP"
+ ],
+ "answer": "C",
+ "cover_text": "You forgot\n*your air*",
+ "env": {},
+ "air": {
+  "from": 38,
+  "to": 6
+ },
+ "shots": [
+  {
+   "type": "stare",
+   "meters": 4.5,
+   "pose": "side",
+   "gun": "low",
+   "fish": "hold",
+   "say": [
+    {
+     "v": "You see the fish.",
+     "s": "You see the fish."
+    },
+    {
+     "v": "You forgot your air.",
+     "s": "You forgot\n*your air.*"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "type": "side",
+   "range": true,
+   "meters": 4.5,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.2,
+     "do": "come_to",
+     "meters": 3.5,
+     "over": 4
+    }
+   ],
+   "say": [
+    {
+     "v": "It is the best dentex of your season. And it keeps coming closer.",
+     "s": "The best dentex of *your season*"
+    },
+    {
+     "v": "Your body has already told you to leave.",
+     "s": "Your body already said *leave*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 3.5,
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.2,
+     "do": "side_on",
+     "over": 1.6
+    }
+   ],
+   "freeze": "p1-0.1",
+   "options_at": "p1",
+   "prompt_at": "p1+1.3",
+   "say": [
+    {
+     "v": "Three and a half metres. Side-on. Perfect.",
+     "s": "Side-on.\n*Perfect.*"
+    },
+    {
+     "v": "What do you do?",
+     "s": ""
+    }
+   ],
+   "min": 6.6
+  },
+  {
+   "type": "pov",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "leave",
+     "meters": 8,
+     "over": 4
+    }
+   ],
+   "options_at": 0,
+   "mark_at": 0.2,
+   "lead": 0.5,
+   "say": [
+    {
+     "v": "You go up. Now.",
+     "s": ""
+    },
+    {
+     "v": "Because the shot is not the end of the dive.",
+     "s": "The shot is *not the end* of the dive"
+    },
+    {
+     "v": "A strong fish pulls. The line tangles. And you still have to swim to the surface.",
+     "s": "The fish pulls.\nThe line tangles."
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "meters": 8,
+   "pose": "side",
+   "buddy": false,
+   "gun": "low",
+   "fish": "hold",
+   "say": [
+    {
+     "v": "Many of the accidents divers talk about start with one more minute for one more fish.",
+     "s": "It starts with *one more minute*"
+    },
+    {
+     "v": "Leave while it still feels easy.",
+     "s": "Leave while it *still feels easy*"
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "catch": false,
+   "say": [
+    {
+     "v": "No fish today. And your buddy is right there, watching you come up.",
+     "s": "No fish today.\nYour buddy is there."
+    },
+    {
+     "v": "One up, one down. Every time.",
+     "s": "One up, one down.\nEvery time."
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "catch": false,
+   "say": [
+    {
+     "v": "This is Spearline. Which fish did you leave because of your air?",
+     "s": "Which fish did you leave because of your air?"
+    }
+   ],
+   "tail": 1.0
+  }
+ ],
+ "caption": "You see the fish. You forgot your air.\n\nThe shot is not the end of the dive.\nLeave while it still feels easy.\nOne up, one down. Every time.\n\nTell us how your buddy system works. Send this to the person who watches you from the surface.\n\nEducation only, not a replacement for a freediving course.\n\nWhich fish did you leave because of your air?\n\n#spearfishing #freediving #freedivingsafety #pescasub #spearline",
+ "pinned_comment": "Do you always dive one up, one down, or does it fall apart when the fish appear?",
+ "claims": [
+  "C09",
+  "C10",
+  "C11"
+ ],
+ "sources": [
+  "One up, one down and leaving the bottom early are standard freediving safety advice. Have a freediving instructor read this one before it goes out."
+ ]
+}

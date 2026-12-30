@@ -1,0 +1,168 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-002",
+ "slug": "pulled-too-early",
+ "title": "You hit the fish, then you pulled",
+ "format": "mistake",
+ "topic": "lost_fish",
+ "hook": "failure_first",
+ "mechanic": "tear_off",
+ "species": "sarago",
+ "fish_cm": 36,
+ "habitat": "rocky reef",
+ "country": null,
+ "options": [
+  "PULL HARD",
+  "HOLD STEADY",
+  "GRAB THE SPEAR"
+ ],
+ "answer": "B",
+ "cover_text": "You hit it.\n*Then you pulled.*",
+ "env": {},
+ "shots": [
+  {
+   "type": "fire",
+   "meters": 3,
+   "pose": "side",
+   "gun": "aim",
+   "fish": "hold",
+   "fire": 0.45,
+   "tear": "p1+0.55",
+   "say": [
+    {
+     "v": "You hit the fish.",
+     "s": "You hit the fish."
+    },
+    {
+     "v": "Then you pulled too early.",
+     "s": "Then you *pulled* too early."
+    }
+   ],
+   "tail": 1.1
+  },
+  {
+   "type": "tip",
+   "depth": 0.5,
+   "pull_at": "p3",
+   "say": [
+    {
+     "v": "Look at the tip. This is your flopper.",
+     "s": "Look at the tip"
+    },
+    {
+     "v": "It can only open once it comes out the far side.",
+     "s": "It opens on the\n*far side*"
+    },
+    {
+     "v": "Here, it is still inside the fish.",
+     "s": "Here it is *still inside*"
+    },
+    {
+     "v": "You pull. And the fish slides straight off.",
+     "s": "You pull. It *slides off.*"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "type": "fire",
+   "meters": 3,
+   "pose": "side",
+   "gun": "aim",
+   "fish": "hold",
+   "fire": 0.6,
+   "freeze": "p1-0.1",
+   "options_at": "p1",
+   "prompt_at": "p1+1.3",
+   "say": [
+    {
+     "v": "So, same fish, same shot. The spear is in.",
+     "s": "Same fish.\nSame shot."
+    },
+    {
+     "v": "What do you do first?",
+     "s": ""
+    }
+   ],
+   "min": 6.4
+  },
+  {
+   "type": "tip",
+   "depth": 1,
+   "options_at": 0,
+   "mark_at": 0.2,
+   "open_at": "p2",
+   "pull_at": "p3",
+   "lead": 0.5,
+   "say": [
+    {
+     "v": "Hold steady.",
+     "s": ""
+    },
+    {
+     "v": "Keep the line tight, but don't yank it.",
+     "s": "Line tight.\n*Don't yank.*"
+    },
+    {
+     "v": "The spear goes through. The flopper opens.",
+     "s": "The flopper *opens*"
+    },
+    {
+     "v": "Now the fish is locked on.",
+     "s": "Now it is *locked on*"
+    }
+   ],
+   "tail": 1.1
+  },
+  {
+   "type": "fire",
+   "meters": 6,
+   "pose": "side",
+   "gun": "aim",
+   "hit": false,
+   "fish": [
+    {
+     "at": 1.1,
+     "do": "bolt"
+    }
+   ],
+   "fire": 0.8,
+   "say": [
+    {
+     "v": "And if the shot was weak, or too far, no flopper in the world will save it.",
+     "s": "A weak shot?\nNo flopper will save it."
+    },
+    {
+     "v": "So get close first.",
+     "s": "So *get close* first"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "type": "surface",
+   "say": [
+    {
+     "v": "Hit. Hold. Then bring it in.",
+     "s": "Hit. Hold.\nThen bring it in."
+    },
+    {
+     "v": "This is Spearline. Single flopper, double flopper, or slip tip?",
+     "s": "Single flopper, double, or slip tip?"
+    }
+   ],
+   "tail": 1.0
+  }
+ ],
+ "caption": "You hit the fish. Then you pulled too early.\n\nThe flopper opens on the far side of the fish.\nKeep the line tight, but don't yank.\nGet close enough for the spear to go all the way through.\n\nTell us which tip you use, and where you dive. Send this to the buddy who loses fish at the last second.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nSingle flopper, double flopper, or slip tip?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Be honest: what cost you your last fish? Shot placement, flopper, distance, or line handling?",
+ "claims": [
+  "C04",
+  "C05",
+  "C06"
+ ],
+ "sources": [
+  "How a hinged barb works: it must clear the exit side to swing open (mechanics of the part). Have a diver confirm the wording on line tension."
+ ]
+}

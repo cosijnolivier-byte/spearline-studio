@@ -1,0 +1,246 @@
+{
+ "id": "001",
+ "slug": "facing-you",
+ "title": "Shoot, wait, or back off?",
+ "topic": "shot_angle",
+ "hook": "stare_pullback",
+ "mechanic": "angle",
+ "fish_cm": 40,
+ "options": [
+  "SHOOT",
+  "WAIT",
+  "BACK OFF"
+ ],
+ "answer": "B",
+ "env": {},
+ "cover_text": "Would you *shoot?*",
+ "shots": [
+  {
+   "type": "stare",
+   "meters": 7,
+   "gun": [
+    {
+     "at": 0,
+     "do": "rise"
+    }
+   ],
+   "say": [
+    {
+     "v": "This fish is seven metres away,",
+     "s": "This fish is\n*7 metres* away"
+    },
+    {
+     "v": "and it's already seen you.",
+     "s": "and it's already *seen you.*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "options_at": "p0",
+   "letters": false,
+   "gun": [
+    {
+     "at": 0,
+     "do": "rise"
+    }
+   ],
+   "say": [
+    {
+     "v": "Shoot, wait, or back off?",
+     "s": null
+    }
+   ],
+   "min": 1.9
+  },
+  {
+   "type": "side",
+   "meters": 7,
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    },
+    {
+     "at": 0.3,
+     "do": "aim"
+    }
+   ],
+   "fish": [
+    {
+     "at": "p1-0.35",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "Most beginners aim straight at it…",
+     "s": "Most beginners aim straight at it…"
+    },
+    {
+     "v": "and it's gone.",
+     "s": "…and it's *gone.*"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "meters": 7,
+   "rewind": true,
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    }
+   ],
+   "fish": [
+    {
+     "at": 1.4,
+     "do": "face"
+    }
+   ],
+   "say": [
+    {
+     "v": "Try again.",
+     "s": "Try again."
+    },
+    {
+     "v": "Gun low.",
+     "s": "Gun low."
+    },
+    {
+     "v": "Look away.",
+     "s": "Gun low.\n*Look away.*"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "follow": true,
+   "range": true,
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    }
+   ],
+   "fish": [
+    {
+     "at": 0,
+     "do": "come_to",
+     "meters": 3.5,
+     "over": 3.6
+    }
+   ],
+   "say": [
+    {
+     "v": "Now it's curious,",
+     "s": "Now it's curious"
+    },
+    {
+     "v": "so it comes closer.",
+     "s": "so it comes *closer.*"
+    },
+    {
+     "v": "But it's still facing you.",
+     "s": "But it's still\n*facing you.*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    }
+   ],
+   "fish": [
+    {
+     "at": 0,
+     "do": "half_turn"
+    }
+   ],
+   "freeze": 0.85,
+   "lead": 0.8,
+   "options_at": "p1",
+   "prompt_at": "p2",
+   "say": [
+    {
+     "v": "Freeze.",
+     "s": null
+    },
+    {
+     "v": "A, B or C?",
+     "s": null
+    },
+    {
+     "v": "Comment before you see the answer.",
+     "s": null
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "gun": [
+    {
+     "at": "p2",
+     "do": "aim"
+    }
+   ],
+   "fish": [
+    {
+     "at": "p1",
+     "do": "side_on"
+    }
+   ],
+   "options_at": 0,
+   "mark_at": 0.2,
+   "say": [
+    {
+     "v": "It's B.",
+     "s": null
+    },
+    {
+     "v": "Wait until it turns side-on.",
+     "s": "until it turns *side-on.*"
+    },
+    {
+     "v": "Now it's a much bigger target.",
+     "s": "Now it's a much\n*bigger target.*"
+    }
+   ]
+  },
+  {
+   "type": "fire",
+   "fire": 0.55,
+   "lead": 0.15,
+   "say": [
+    {
+     "v": "That half-second is the difference",
+     "s": "That half-second is the difference"
+    },
+    {
+     "v": "between chasing and hunting.",
+     "s": "between chasing and *hunting.*"
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "say": [
+    {
+     "v": "Send this to the buddy who always shoots too early.",
+     "s": "Send this to\nthe buddy who\nalways shoots\ntoo early"
+    }
+   ]
+  }
+ ],
+ "caption": "A, B or C? Comment before you see the answer 👇\n\nA seabream comes in to 3.5 metres and it's looking straight at you.\nA: Shoot\nB: Wait\nC: Back off\n\nSend this to the buddy who always shoots too early.\n\n#spearfishing #freediving #pescasub #chassesousmarine #seabream",
+ "pinned_comment": "I say B, but I know some of you would shoot. What would change your mind: current, low on air, or a bigger fish?",
+ "why_true": "A fish seen head-on shows a narrow target; side-on exposes the whole flank behind the gill plate.",
+ "account": "spearline",
+ "language": "en",
+ "format": "reference",
+ "species": "sarago"
+}

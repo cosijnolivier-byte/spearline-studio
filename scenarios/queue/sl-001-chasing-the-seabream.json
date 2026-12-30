@@ -1,0 +1,260 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-001",
+ "slug": "chasing-the-seabream",
+ "title": "You chase the seabream",
+ "format": "mistake",
+ "topic": "patience",
+ "hook": "mistake_visible",
+ "mechanic": "second_chance",
+ "species": "orata",
+ "fish_cm": 38,
+ "habitat": "rocky reef",
+ "country": null,
+ "options": [
+  "FOLLOW IT",
+  "FREEZE",
+  "SHOOT NOW"
+ ],
+ "answer": "B",
+ "cover_text": "You *chase* the seabream",
+ "env": {},
+ "shots": [
+  {
+   "type": "stare",
+   "meters": 5,
+   "pose": "side",
+   "gun": "aim_hard",
+   "fish": [
+    {
+     "at": "p1+0.35",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "You chase the seabream.",
+     "s": "You chase the seabream."
+    },
+    {
+     "v": "That is why it leaves.",
+     "s": "That is why\n*it leaves.*"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "type": "side",
+   "meters": 4.5,
+   "pose": "side",
+   "gun": [
+    {
+     "at": 0,
+     "do": "low"
+    },
+    {
+     "at": "p1",
+     "do": "aim_hard"
+    }
+   ],
+   "fish": [
+    {
+     "at": 0.2,
+     "do": "turn_tail"
+    },
+    {
+     "at": "p2",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "It turned away once.",
+     "s": "It turned away *once.*"
+    },
+    {
+     "v": "You pushed forward and pointed the gun.",
+     "s": "You pushed forward and pointed the gun"
+    },
+    {
+     "v": "Now it is gone for good.",
+     "s": "Now it is *gone.*"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "rewind": true,
+   "meters": 4.5,
+   "pose": "side",
+   "gun": "low",
+   "fish": "hold",
+   "lead": 1.0,
+   "say": [
+    {
+     "v": "Go back to the moment it turns.",
+     "s": "Back to the moment it *turns*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 4.5,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.2,
+     "do": "turn_tail",
+     "over": 1.5
+    }
+   ],
+   "freeze": "p1-0.1",
+   "options_at": "p1",
+   "prompt_at": "p1+1.3",
+   "say": [
+    {
+     "v": "It is leaving.",
+     "s": "It is leaving."
+    },
+    {
+     "v": "What do you do?",
+     "s": ""
+    }
+   ],
+   "min": 5.6
+  },
+  {
+   "type": "pov",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "leave",
+     "meters": 6.5,
+     "over": 3
+    }
+   ],
+   "options_at": 0,
+   "mark_at": 0.2,
+   "lead": 0.5,
+   "say": [
+    {
+     "v": "You freeze.",
+     "s": ""
+    },
+    {
+     "v": "Gun low. Eyes off the fish.",
+     "s": "Gun low.\nEyes *off* the fish."
+    },
+    {
+     "v": "Fish see almost all the way round. It is leaving, and it is still checking on you.",
+     "s": "It leaves, and it is *still checking* on you"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "follow": true,
+   "meters": 6.5,
+   "pose": "side",
+   "range": true,
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.1,
+     "do": "face"
+    },
+    {
+     "at": "p1",
+     "do": "come_to",
+     "meters": 4.5,
+     "over": 3.6
+    }
+   ],
+   "say": [
+    {
+     "v": "Nothing follows it. Nothing moves.",
+     "s": "Nothing follows.\nNothing moves."
+    },
+    {
+     "v": "So the seabream does what seabream do. It gets curious.",
+     "s": "So it gets *curious*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 4.5,
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.1,
+     "do": "come_to",
+     "meters": 3.3,
+     "over": 3.2
+    },
+    {
+     "at": "p2",
+     "do": "side_on"
+    }
+   ],
+   "say": [
+    {
+     "v": "Four and a half metres. Four.",
+     "s": "It comes back"
+    },
+    {
+     "v": "Three and a half. Still not yet.",
+     "s": "Still *not yet*"
+    },
+    {
+     "v": "Now it shows you its side.",
+     "s": "Now it shows you *its side*"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "type": "fire",
+   "meters": 3.3,
+   "pose": "side",
+   "gun": "aim",
+   "fish": "hold",
+   "fire": "p0+0.5",
+   "say": [
+    {
+     "v": "That is the shot you never get by chasing.",
+     "s": "The shot you *never* get by chasing"
+    }
+   ],
+   "tail": 0.9
+  },
+  {
+   "type": "surface",
+   "say": [
+    {
+     "v": "Don't follow the fish. Let it come back.",
+     "s": "Don't follow it.\nLet it come back."
+    },
+    {
+     "v": "This is Spearline. How long do you wait before you move?",
+     "s": "How long do you wait before you move?"
+    }
+   ],
+   "tail": 1.0
+  }
+ ],
+ "caption": "You chase the seabream. That is why it leaves.\n\nGun low.\nEyes off the fish.\nGive it time to come back.\n\nTell us if this works where you dive, or if your seabream is completely different. Send this to the buddy who always swims after them.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nHow long do you wait before you move?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Experienced divers: what changes this in your area: visibility, current, depth, or fish size?",
+ "claims": [
+  "C01",
+  "C02",
+  "C03"
+ ],
+ "sources": [
+  "Seabream eyes sit on the sides of the head, which gives a very wide field of view (general fish biology).",
+  "Fish returning to a still diver is the principle behind aspetto and agguato. Practice knowledge: have a diver confirm the wording."
+ ]
+}

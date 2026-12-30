@@ -1,0 +1,39 @@
+# Renders every new or changed scenario in scenarios/queue, adds the voice, and hosts the files on GitHub Pages.
+name: render
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths: ['scenarios/queue/**', 'engine/**', 'config.json', 'data/claims.json', '.github/workflows/render.yml']
+  workflow_dispatch:
+concurrency: { group: render, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/cache@v4
+        with: { path: cache, key: 'voice-${{ github.run_id }}', restore-keys: voice- }
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy
+          if [ "${{ vars.DRAFT_VOICE }}" = "true" ]; then pip install -q sherpa-onnx==1.13.8; fi
+          npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - name: Open the hosted files
+        run: bash engine/pages.sh open
+      - name: Build what is new
+        env: { ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}', PAGES_MEDIA: ../pages/media }
+        run: python engine/make_queue.py ${{ vars.DRAFT_VOICE == 'true' && '--draft-voice' || '' }}
+      - name: Host the files
+        if: always()
+        run: bash engine/pages.sh save
+      - name: Bring work from a Claude branch onto main
+        if: success() && github.ref != 'refs/heads/main'
+        run: git push origin HEAD:main || echo "main has moved on, merge by hand"
