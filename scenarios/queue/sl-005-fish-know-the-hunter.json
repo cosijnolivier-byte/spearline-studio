@@ -214,7 +214,7 @@
   },
   {
    "type": "reach",
-   "meters": 2.6,
+   "meters": 1.7,
    "calm": true,
    "sign": "PROTECTED AREA",
    "say": [
@@ -355,6 +355,6 @@
   "result": "pass",
   "date": "2026-12-30",
   "note": "Every line checked against the study. The gun itself is not proven, and the script says so. Range is attributed to the researchers.",
-  "words": "27897aab7edec29c"
+  "words": "c94b9cd0829bcbae"
  }
 }
