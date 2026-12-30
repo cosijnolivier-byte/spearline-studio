@@ -18,7 +18,7 @@ Use the Metricool connector. Find its tools with a tool search for "metricool". 
 3. Schedule an Instagram **Reel**: `video` and `cover` links from `media/latest.json`, caption, first comment, **AI-generated content label on**, also shown in the feed.
 4. The video must have a passed fact check for its current words (`fact-check.md`) and a person's approval. `python engine/check.py --posting FILE` shows what is missing.
 5. The file must be at a public direct link. Open the link once before scheduling. If it does not load, do not schedule.
-6. **YouTube and TikTok** get the same video at the same time, as separate posts, so one refusal does not stop the other. YouTube: type `short`, public, category SPORTS, not made for kids, AI content on, title is the opening line. TikTok: the title is required, public, `isAigc` on, no added music. Neither gets a first comment.
+6. **YouTube and TikTok** get the same video at the same time, as separate posts, so one refusal does not stop the other. YouTube: type `short`, public, category SPORTS, not made for kids, AI content off, title is the opening line. TikTok: the title is required, public, `isAigc` off, no added music. Neither gets a first comment.
 7. Time is in the channel's time zone. After 20 posts, compare the slots with Metricool's best times and change `slots` in `config.json` if they clearly differ.
 
 If the connector fails twice, stop. Give the person the video link, caption and first comment so they can post by hand.
