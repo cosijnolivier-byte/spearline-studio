@@ -38,3 +38,8 @@ The connector does not give comments. Once a week ask the person to paste the in
 ## Costs to keep in mind
 - Metricool Free allows 20 scheduled posts a month. Two a day is about 60, so a paid plan is needed.
 - ElevenLabs charges by the character. About 650 characters a video is about 39,000 a month at two a day. `eleven_flash_v2_5` counts half, `eleven_multilingual_v2` counts full. Lines that did not change are never bought twice.
+
+## Learned on 30 December 2026
+- YouTube and TikTok can go in one Metricool post: two providers, one text, `youtubeData` and `tiktokData`.
+- YouTube refuses a custom cover until the channel owner has verified the phone number at youtube.com/verify. The video itself still goes live, and Metricool shows a warning.
+- For a cover from inside the video use `videoCoverMilliseconds` instead of `videoThumbnailUrl`.
