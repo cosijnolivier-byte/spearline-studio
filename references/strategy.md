@@ -44,6 +44,18 @@ A new country opens only when all four are true: a format is proven, comments sh
 
 A local diver confirms these names before use. The same opening in five languages, as a pattern: IT "Insegui l'orata. Per questo scappa." ES "Persigues la dorada. Por eso se va." HR "Juriš oradu. Zato bježi." FR "Tu poursuis la dorade. C'est pour ça qu'elle part." GR "Κυνηγάς την τσιπούρα. Γι' αυτό φεύγει."
 
+## Fast explainer style (from 30 December 2026)
+
+One surprising, sourced fact about fish or water, told in 35 to 45 seconds. This leads, the mistake videos are the second series.
+- **Order of topics:** fish behaviour, colour underwater, recognising species, depth, visibility.
+- **Goal: sends.** Instagram's head says sends matter most for reaching people who do not follow you. End on a line you would send to a buddy.
+- **Pace:** a new picture every 2.5 to 4 seconds, about 175 words a minute. Large explainer channels sit at 2.5 to 3.5 seconds and 159 to 213 words (a small sample, so test it).
+- **Build:** strange picture, surprising fact, proof, what it means for your dive, a line worth sending, one question.
+- **A, B, C only when divers would really disagree.** An obvious answer starts no conversation.
+- **Voice:** Adam (ElevenLabs), the whole script in one take, set in `config.json`.
+- **Length is a test.** The friend's channel did better at 45 to 75 seconds. Compare after 10 videos.
+Example: `sl-005`. Scenes are described in `scenario-guide.md`.
+
 ## Formats
 
 **Launch formats, rotated evenly until one is proven:**
@@ -95,7 +107,7 @@ The numbers of yesterday choose the video of tomorrow, for each account on its o
 - After 30 days the best format gets half the slots and the weakest stops.
 - Comments are research. Corrections, local names and species requests go into the next scripts.
 
-"Normal" is the median of the account. A hit is 1.5 times normal, a heavy miss is half of normal. Views count for 40%, sends for 20%, saves and comments for 15% each, follows for 10%, all per 1,000 views. These cut-offs and weights are our starting choice, not from the strategy document. Change them in `config.json` and `learn.py`.
+"Normal" is the median of the account. A hit is 1.5 times normal, a heavy miss is half of normal. Views count for 35%, sends for 30%, saves for 15%, comments and follows for 10% each, all per 1,000 views. These cut-offs and weights are our starting choice, not from the strategy document. Change them in `config.json` and `learn.py`.
 
 **The signal that matters most is not likes.** It is "animate dentex in Greece", "that would never work in Croatia", "do one about buddy safety", "when is the app coming?". That is a community, not only an audience.
 

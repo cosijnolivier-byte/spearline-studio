@@ -29,7 +29,7 @@ If the connector fails twice, stop. Give the person the video link, caption and 
 Use `null` for what Metricool does not show. Never estimate. Then `python engine/learn.py add FILE`.
 Measure every post at about the same age. Late numbers are higher and would make old posts look better.
 
-Watch time and the share that skips in 3 seconds are the best clue for why a video failed. If Metricool does not have them, ask the person once a week for a screenshot of Instagram Insights for the best and worst video.
+Metricool has both for reels: average watch time (IGRE24) and skip rate (IGRE30). They are the best clue for why a video failed. If Metricool does not have them, ask the person once a week for a screenshot of Instagram Insights for the best and worst video.
 
 ## Comments
 The connector does not give comments. Once a week ask the person to paste the interesting ones. Store corrections, local names and requests with `python engine/learn.py note "text" --id SL-001`. Draft replies as a follow-up question when asked. The person posts them.

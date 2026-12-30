@@ -36,6 +36,20 @@ Six to nine shots. One action per shot.
 | `tip` | Close-up, cut through the fish, with the flopper | `depth` 0.5 is still inside, 1 is through. `pull_at`, `open_at` |
 | `surface` | The diver at the surface | `catch: false` for no fish |
 
+**Fast explainer scenes** (`engine/lib/scenes.js`, sizes are true to scale). Add `"pace": {"lead": 0.06, "tail": 0.12}` to the scenario.
+
+| `type` | What you see | Extra fields |
+|---|---|---|
+| `eye` | The fish's eye fills the frame, the hunter grows in it | |
+| `fishview` | The hunter coming, through the fish's eyes | `from`, `to` size |
+| `count` | A crowd of fish and a running number | `number`, `unit` |
+| `kit` | A `snorkeler` or `spearo`, the camera jumps to each part | `kind`, `tags`: `[text, part, time, zoom]`, parts `suit`, `fins`, `gun`, `mask` |
+| `lanes` | Both divers, one above the other, the fish flees at two moments | `flee`: `[snorkeler, spearfisher]` |
+| `reach` | The gun's reach and a fish outside it. `calm: true` shows fish that stay | `meters`, `kind`, `sign` |
+| `suspects` | Gun, suit and fins light up as A, B, C | `parts`: `[text, part, time]` |
+
+`sfx` adds sounds to any shot: `[["whoosh", 0], ["tock", "p1"]]`.
+
 On every underwater shot:
 - `meters`: distance to the fish. Clean hits stay within 4 m.
 - `pose: "side"` starts the fish side-on. Without it the fish faces the diver.
@@ -55,7 +69,7 @@ On every underwater shot:
 - `"s": ""` clears the screen. Leave `s` out and the last line stays.
 - Break lines yourself with `\n` where a line wraps badly.
 - Numbers in the voice are written out: "three and a half metres".
-- 520 to 780 spoken characters gives 50 to 65 seconds.
+- 550 to 700 spoken characters gives 35 to 45 seconds at the set pace.
 - Short sentences. No long dashes. No "did you know", no "in this video".
 - Sound like one diver talking to another at the boat.
 

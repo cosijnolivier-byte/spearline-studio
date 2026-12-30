@@ -16,7 +16,7 @@
         "12:00",
         "18:30"
       ],
-      "voice_id": "CJlEMfhTiz6ruIfdcWB8",
+      "voice_id": "QAmlwgbPtjxpk7u98Qs9",
       "auditor": "PASTE_NAME",
       "review_first": 6,
       "hashtags": [
@@ -47,7 +47,10 @@
     }
   },
   "voice": {
-    "model": "eleven_flash_v2_5",
+    "model": "eleven_v4",
+    "one_take": true,
+    "stability": 0.5,
+    "words_a_minute": 175,
     "settings": {
       "stability": 0.45,
       "similarity_boost": 0.8,
@@ -58,16 +61,17 @@
   },
   "video": {
     "aim_seconds": [
-      50,
-      65
+      35,
+      45
     ],
     "allow_seconds": [
-      40,
+      28,
       75
     ]
   },
   "formats": {
     "launch": [
+      "science",
       "mistake",
       "decision",
       "habitat"

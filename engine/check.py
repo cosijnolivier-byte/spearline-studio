@@ -3,7 +3,8 @@ Stops a weak, unsafe or broken scenario before it costs voice credits or gets po
 import datetime as dt, hashlib, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
-SPECIES = {'sarago': (12, 45), 'orata': (20, 60), 'dentice': (30, 90)}; FORMATS = ['mistake', 'decision', 'habitat', 'identity', 'technique', 'community']
+SPECIES = {'sarago': (12, 45), 'orata': (20, 60), 'dentice': (30, 90)}; FORMATS = ['science', 'mistake', 'decision', 'habitat', 'identity', 'technique', 'community']
+SCENES = ['eye', 'fishview', 'count', 'kit', 'lanes', 'reach', 'suspects']      # engine/lib/scenes.js, the fast explainer style
 BANNED = [(r'\bguarantee', 'no promises'), (r'\bnever miss', 'no promises'), (r'\b\d+\s?(%|percent|per cent)\b', 'no percentages without a source on file'), (r'hold your breath (longer|until|past)', 'no breath-hold challenges'), (r'(push|fight) (through|past) (the|your) (urge|contractions)', 'no breath-hold challenges'), (r'\b\d{1,2}\.\d{3,}\s*[,NSEW]', 'no coordinates'), (r'\bsecret spot', 'no spot burning'), (r'\bblood\b', 'no gore')]
 QUESTION = r"^(have|has|do|does|did|are|is|can|could|would|will|what|why|how|which|who|when|where|hai|sei|sai|perch|come|cosa|quale|has|sabes|quieres)\b"
 words = lambda t: set(re.findall(r'[^\W\d_]{4,}', t.lower()))
@@ -45,7 +46,7 @@ def check(scn, hist=None, posting=False):
     # the opening
     if '?' in first or re.search(QUESTION, first, re.I): E.append(f'the opening is a question ("{first}"). Open with a statement in the you-form')
     if len(first) > 45: W.append('the first phrase is long. The hook should land in about two seconds')
-    if shots[0]['type'] not in ('stare', 'fire'): W.append('open on the fish or on the failure (stare or fire)')
+    if shots[0]['type'] not in ('stare', 'fire', 'eye', 'fishview'): W.append('open on the fish or on the failure (stare or fire)')
     if not any(a.get('do') in ('bolt', 'leave', 'half_turn', 'turn_tail', 'come_to') for a in (shots[0].get('fish') if isinstance(shots[0].get('fish'), list) else [])) and shots[0]['type'] == 'stare' and not scn.get('air'): W.append('nothing goes wrong in the first shot. Let the fish react within three seconds')
     # the decision, when the format has one
     if scn.get('options'):
@@ -70,9 +71,9 @@ def check(scn, hist=None, posting=False):
     for b, why in BANNED:
         if re.search(b, say + ' ' + show + ' ' + cap, re.I): E.append(f'{why}: /{b}/')
     if any(ord(c) in (0x2014, 0x2013) for c in say + show + cap): W.append('long dash in the copy. Use a full stop or a comma')
-    if len(say) > 860: W.append(f'{len(say)} spoken characters. Aim for 520 to 780')
+    if len(say) > 780: W.append(f'{len(say)} spoken characters. Aim for 550 to 700')
     for i, s in enumerate(shots):
-        if s['type'] not in ('stare', 'pov', 'side', 'fire', 'tip', 'surface'): E.append(f'shot {i}: unknown type {s["type"]}'); continue
+        if s['type'] not in ('stare', 'pov', 'side', 'fire', 'tip', 'surface', *SCENES): E.append(f'shot {i}: unknown type {s["type"]}'); continue
         if s['type'] == 'fire' and s.get('hit') is not False and s.get('meters', 0) > 4: E.append(f'shot {i}: a clean hit at {s["meters"]} m teaches a bad range. Keep hits within 4 m')
         for p in s.get('say', []):
             if len((p.get('s') or '').replace('*', '')) > 60: W.append(f'shot {i}: long line on screen: "{p["s"]}"')

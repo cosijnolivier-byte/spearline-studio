@@ -1,0 +1,360 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-005",
+ "slug": "fish-know-the-hunter",
+ "title": "Fish can tell you're a spearfisher",
+ "format": "science",
+ "topic": "fish_senses",
+ "hook": "myth_statement",
+ "mechanic": "study_reveal",
+ "species": "sarago",
+ "fish_cm": 34,
+ "habitat": "rocky reef",
+ "country": null,
+ "cover_text": "Fish *know* what you are",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "eye",
+   "lead": 0.05,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "heart",
+     0.9
+    ]
+   ],
+   "say": [
+    {
+     "v": "Fish can tell you're a spearfisher.",
+     "s": "Fish *can tell* you're\na spearfisher"
+    }
+   ]
+  },
+  {
+   "type": "fishview",
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "And they leave before you get close.",
+     "s": "And they leave\n*before* you're close"
+    }
+   ]
+  },
+  {
+   "type": "count",
+   "number": 1328,
+   "unit": "fish tested",
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     0.8
+    ],
+    [
+     "ping",
+     1.5
+    ]
+   ],
+   "say": [
+    {
+     "v": "Scientists tested over thirteen hundred fish in the Mediterranean.",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "type": "kit",
+   "kind": "snorkeler",
+   "sfx": [
+    [
+     "surface",
+     0
+    ]
+   ],
+   "tags": [
+    [
+     "SHORT FINS",
+     "fins",
+     "p1",
+     6.2
+    ],
+    [
+     "COLOURED MASK",
+     "mask",
+     "p2",
+     11
+    ]
+   ],
+   "say": [
+    {
+     "v": "First, a snorkeler.",
+     "s": "First, a *snorkeler*"
+    },
+    {
+     "v": "Short fins,"
+    },
+    {
+     "v": "coloured mask."
+    }
+   ]
+  },
+  {
+   "type": "kit",
+   "kind": "spearo",
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ],
+   "tags": [
+    [
+     "BLACK SUIT",
+     "suit",
+     "p1",
+     5.6
+    ],
+    [
+     "LONG FINS",
+     "fins",
+     "p2",
+     5
+    ],
+    [
+     "SPEARGUN",
+     "gun",
+     "p3",
+     5.2
+    ]
+   ],
+   "say": [
+    {
+     "v": "Then, a spearfisher.",
+     "s": "Then, a *spearfisher*"
+    },
+    {
+     "v": "Black suit,"
+    },
+    {
+     "v": "long fins,"
+    },
+    {
+     "v": "speargun."
+    }
+   ]
+  },
+  {
+   "type": "lanes",
+   "flee": [
+    2.75,
+    1.35
+   ],
+   "min": 4.3,
+   "sfx": [
+    [
+     "whoosh",
+     1.35
+    ],
+    [
+     "bubbles",
+     1.5
+    ],
+    [
+     "whoosh",
+     2.75
+    ]
+   ],
+   "say": [
+    {
+     "v": "The white seabream fled from the spearfisher sooner.",
+     "s": "It fled from the\n*spearfisher* sooner"
+    }
+   ]
+  },
+  {
+   "type": "reach",
+   "meters": 4,
+   "sfx": [
+    [
+     "tock",
+     0.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "Where people hunt, it fled at more than four metres, on average.",
+     "s": "Where we hunt:\n*over 4 metres*"
+    },
+    {
+     "v": "Out of range for most spearguns, the researchers say.",
+     "s": "Out of range for\n*most spearguns*"
+    }
+   ]
+  },
+  {
+   "type": "reach",
+   "meters": 2.6,
+   "calm": true,
+   "sign": "PROTECTED AREA",
+   "say": [
+    {
+     "v": "In protected areas, divers got closer.",
+     "s": "In protected areas,\ndivers got *closer*"
+    }
+   ],
+   "kind": "snorkeler"
+  },
+  {
+   "type": "suspects",
+   "parts": [
+    [
+     "THE GUN?",
+     "gun",
+     "p1"
+    ],
+    [
+     "THE SUIT?",
+     "suit",
+     "p2"
+    ],
+    [
+     "THE FINS?",
+     "fins",
+     "p3"
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ],
+    [
+     "tock",
+     "p2"
+    ],
+    [
+     "tock",
+     "p3"
+    ]
+   ],
+   "tail": 0.35,
+   "say": [
+    {
+     "v": "So what gives you away?",
+     "s": "So what *gives you away?*"
+    },
+    {
+     "v": "The gun?"
+    },
+    {
+     "v": "The suit?"
+    },
+    {
+     "v": "The fins?"
+    }
+   ]
+  },
+  {
+   "type": "fishview",
+   "from": 5,
+   "to": 9,
+   "sfx": [
+    [
+     "heart",
+     0.4
+    ],
+    [
+     "heart",
+     1.2
+    ]
+   ],
+   "say": [
+    {
+     "v": "The study can't say. The fish saw the whole hunter.",
+     "s": "The study can't say.\nThey saw *the whole hunter*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 2.6,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "face",
+     "over": 0.5
+    },
+    {
+     "at": "p1+1.0",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "So if it leaves early, maybe it's not your aim.",
+     "s": "Maybe it's not\n*your aim*"
+    },
+    {
+     "v": "Maybe it's your outfit.",
+     "s": "Maybe it's\n*your outfit*"
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "catch": false,
+   "tail": 0.7,
+   "say": [
+    {
+     "v": "This is Spearline.",
+     "s": ""
+    },
+    {
+     "v": "What would you change first?",
+     "s": "What would you\nchange first?"
+    }
+   ]
+  }
+ ],
+ "caption": "Fish can tell you're a spearfisher. Often before you get close.\n\nScientists approached 1,328 fish in the north-western Mediterranean, once dressed as a snorkeler and once as a spearfisher.\nWhite seabream fled from the spearfisher earlier.\nNobody knows yet if it is the gun, the suit or the fins.\n\nSend this to the buddy who always blames his aim.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat would you change first: gun, suit or fins?\n\nStudy: Sbragaglia et al. 2018, ICES Journal of Marine Science.\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Experienced divers: have you ever changed your suit, fins or gun colour and seen a difference?",
+ "claims": [
+  "C21",
+  "C22",
+  "C23"
+ ],
+ "sources": [
+  "https://doi.org/10.1093/icesjms/fsy059",
+  "https://www.biorxiv.org/content/10.1101/205344v1.full",
+  "https://www.eurekalert.org/news-releases/578192"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Every line checked against the study. The gun itself is not proven, and the script says so. Range is attributed to the researchers.",
+  "words": "27897aab7edec29c"
+ }
+}

@@ -9,7 +9,7 @@ from statistics import median
 ROOT = Path(__file__).resolve().parent.parent; D = ROOT / 'data'; SPECIES = ['sarago', 'orata', 'dentice']
 read = lambda n, d: json.loads((D / n).read_text()) if (D / n).exists() else d
 write = lambda n, x: (D / n).write_text(json.dumps(x, indent=1, ensure_ascii=False))
-WEIGHT = {'views': .40, 'shares': .20, 'saves': .15, 'comments': .15, 'follows': .10}      # views carry reach, the other four are per 1,000 views
+WEIGHT = {'views': .35, 'shares': .30, 'saves': .15, 'comments': .10, 'follows': .10}      # views carry reach, the other four are per 1,000 views
 HOOKS = ['mistake_visible', 'failure_first', 'fish_reacts', 'danger_first', 'myth_statement']
 
 def add(rows):

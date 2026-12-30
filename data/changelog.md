@@ -10,3 +10,7 @@ One line per change: date, what, why, the number behind it.
 - 2026-12-30: Fact check added as a fixed step (references/fact-check.md) and as a block on posting. Reason: the first check of three pilots found an error in SL-002 and one in SL-003.
 - 2026-12-30: SL-002 taken off the schedule and back to the queue. The approval was for the old words, so it needs a new one after the rewrite.
 - 2026-12-30: Video links now go straight to the gh-pages branch. Tested with Metricool, GitHub Pages is not needed.
+- 2026-12-30: New fast explainer style with 7 new scenes. Reason: our videos had 7 to 10 seconds a picture and 115 words a minute, large explainer channels 2.5 to 3.5 seconds and 159 to 213 words. The owner also found them slow.
+- 2026-12-30: Voice changed from Magellan to Adam (QAmlwgbPtjxpk7u98Qs9, model eleven_v4), chosen by the owner. One take for the whole script, at 175 words a minute.
+- 2026-12-30: Sends weigh 30% in the score (was 20%), comments 10% (was 15%).
+- 2026-12-30: SL-002 and SL-003 moved to scenarios/rework after failing the fact check.

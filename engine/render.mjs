@@ -18,7 +18,7 @@ const exe = process.env.CHROMIUM_PATH || (existsSync('/opt/pw-browsers') ? readd
 const art = { diver: JSON.parse(readFileSync(join(HERE, 'art/diver.json'))), img: Object.fromEntries(readdirSync(join(HERE, 'art')).filter(f => f.endsWith('.webp')).map(f => [f.slice(0, -5), 'data:image/webp;base64,' + b64(join(HERE, 'art', f))])) };
 const html = readFileSync(join(HERE, 'page.html'), 'utf8').replace(/FONT(\d+)/g, (_, w) => 'data:font/woff2;base64,' + b64(join(HERE, 'fonts/manrope-latin-' + w + '-normal.woff2')));
 const browser = await chromium.launch({ ...(exe ? { executablePath: exe } : {}), args: ['--no-sandbox', '--font-render-hinting=none', '--force-color-profile=srgb'] });
-async function page() { const p = await browser.newPage(); p.on('pageerror', e => { console.error('PAGE ERROR', e.message); process.exitCode = 1; }); await p.setContent(html); for (const f of ['fx', 'art', 'timeline', 'shots']) await p.addScriptTag({ content: readFileSync(join(HERE, 'lib/' + f + '.js'), 'utf8') });
+async function page() { const p = await browser.newPage(); p.on('pageerror', e => { console.error('PAGE ERROR', e.message); process.exitCode = 1; }); await p.setContent(html); for (const f of ['fx', 'art', 'timeline', 'scenes', 'shots']) await p.addScriptTag({ content: readFileSync(join(HERE, 'lib/' + f + '.js'), 'utf8') });
   await p.evaluate(async ([s, v, a]) => { await STUDIO.load(s, v, a); window.C = document.getElementById('c').getContext('2d', { willReadFrequently: true }); window.shot = (t, q = .93) => { STUDIO.draw(C, t); return document.getElementById('c').toDataURL('image/jpeg', q).split(',')[1]; }; }, [scn, voice, art]); return p; }
 const p0 = await page();
 if (mode === 'stills') { // one sheet: each shot near its start, middle and end

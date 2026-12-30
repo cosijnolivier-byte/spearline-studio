@@ -67,7 +67,7 @@ window.W ||= {};
     if (toUs || Math.abs(sa) < .5) tail();
     mid(); pelvic(-near); if (Math.abs(ca) < .55) pectoral(-near);
     // the solid
-    const N = Math.max(64, Math.min(L > 600 ? 190 : 126, Math.round(L / 4.4))), M = N > 80 ? 36 : 30, lx = -.30, ly = -.80, lz = .52, C1 = [.255, .355, .455, .560, .670], C2 = [.305, .405, .507, .615, .725];
+    const N = o.fine ? 420 : Math.max(64, Math.min(L > 600 ? 190 : 126, Math.round(L / 4.4))), M = o.fine ? 96 : N > 80 ? 36 : 30, lx = -.30, ly = -.80, lz = .52, C1 = [.255, .355, .455, .560, .670], C2 = [.305, .405, .507, .615, .725];
     const ring = Array.from({ length: N + 1 }, (_, i) => { const s = Math.pow(i / N, 1.12), r = []; // rows of points, snout to tail
       for (let j = 0; j <= M; j++) { const q = j / M * FX.TAU, v = Math.sin(q), cz = Math.cos(q); r.push(at(s, v, cz >= 0 ? 1 : -1)); } return r; });
     const lw = Math.max(.8, L * .0014); c.lineWidth = lw;

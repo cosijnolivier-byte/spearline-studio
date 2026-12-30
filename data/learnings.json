@@ -1,0 +1,104 @@
+{
+ "updated": "2026-12-30",
+ "accounts": {
+  "spearline": {
+   "posts": 1,
+   "judged": 0,
+   "still_too_young_or_no_numbers": 1,
+   "middle_post": {},
+   "verdicts": {},
+   "formats": {
+    "science": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "mistake": {
+     "state": "testing",
+     "posts": 1,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "decision": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "habitat": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "identity": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "technique": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    },
+    "community": {
+     "state": "untested",
+     "posts": 0,
+     "judged": 0,
+     "average": null,
+     "why": ""
+    }
+   },
+   "traits_hints_only": {
+    "hook": {},
+    "mechanic": {},
+    "species": {},
+    "topic": {},
+    "slot": {}
+   },
+   "ready_to_port": [],
+   "avoid_repeating": [
+    [
+     "orata",
+     "second_chance"
+    ],
+    [
+     "sarago",
+     "study_reveal"
+    ]
+   ],
+   "in_queue": [
+    "SL-005"
+   ],
+   "make_next": [
+    {
+     "slot": "12:00",
+     "job": "launch test",
+     "format": "decision",
+     "species": "dentice",
+     "hook": "failure_first",
+     "why": "the launch formats rotate evenly until one is proven"
+    },
+    {
+     "slot": "18:30",
+     "job": "launch test",
+     "format": "science",
+     "species": "sarago",
+     "hook": "fish_reacts",
+     "why": "the launch formats rotate evenly until one is proven"
+    }
+   ],
+   "how_sure": "no verdicts before 5 judged posts. One flop means little."
+  }
+ },
+ "open_comment_notes": []
+}

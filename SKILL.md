@@ -5,7 +5,7 @@ description: Makes, checks, schedules and improves Spearline's animated spearfis
 
 # Spearline studio
 
-Spearline makes short animated spearfishing videos (50 to 65 seconds, 9:16). Each one teaches one thing: one species, one situation, one mistake or decision. You write a scenario as a small text file. The engine turns it into a finished video with voice, sound, captions on screen and a cover. Every result feeds the next choice.
+Spearline makes short animated spearfishing videos (35 to 45 seconds, 9:16). Each one teaches one thing: one species, one situation, one mistake or decision. You write a scenario as a small text file. The engine turns it into a finished video with voice, sound, captions on screen and a cover. Every result feeds the next choice.
 
 Read `references/strategy.md` first in any session where you choose or write a video.
 
@@ -17,6 +17,7 @@ The home is a GitHub repository with the contents of this folder. **The reposito
 |---|---|
 | `config.json` | accounts, posting times, voices, format rules |
 | `scenarios/queue/` | videos waiting to be built or posted |
+| `scenarios/rework/` | videos that failed the fact check and need a rewrite |
 | `scenarios/done/` | videos that were scheduled |
 | `data/history.json` | everything posted, with format, species, hook |
 | `data/metrics.json` | the numbers from Metricool |
