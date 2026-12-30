@@ -1,6 +1,6 @@
 """python engine/check.py scenarios/queue/*.json
 Stops a weak, unsafe or broken scenario before it costs voice credits or gets posted. Errors block the build. Notes are advice."""
-import datetime as dt, json, re, sys
+import datetime as dt, hashlib, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SPECIES = {'sarago': (12, 45), 'orata': (20, 60), 'dentice': (30, 90)}; FORMATS = ['mistake', 'decision', 'habitat', 'identity', 'technique', 'community']
@@ -9,6 +9,17 @@ QUESTION = r"^(have|has|do|does|did|are|is|can|could|would|will|what|why|how|whi
 words = lambda t: set(re.findall(r'[^\W\d_]{4,}', t.lower()))
 spoken = lambda s: ' '.join(p.get('v', '') for q in s.get('shots', []) for p in q.get('say', []))
 def history(): f = ROOT / 'data/history.json'; return json.loads(f.read_text()) if f.exists() else []
+def words_hash(scn):   # changes when anything a viewer reads or hears changes, or what the picture shows
+    return hashlib.sha256(json.dumps([scn.get(k) for k in ('shots', 'options', 'answer', 'cover_text', 'caption', 'pinned_comment', 'claims')], sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:16]
+def facts(scn):
+    """the web fact check of references/fact-check.md. It comes on top of a person's approval and never replaces it"""
+    F = scn.get('fact_check') or {}; f = ROOT / 'data/claims.json'; K = {c['id']: c for c in json.loads(f.read_text())} if f.exists() else {}; P = []
+    if F.get('result') != 'pass': P.append('no passed fact check (references/fact-check.md)' + (f': {F["note"]}' if F.get('note') else ''))
+    elif F.get('words') != words_hash(scn): P.append('the script changed after the fact check. Check it again')
+    for i in scn.get('claims') or []:
+        st = K.get(i, {}).get('check', {}).get('status', 'not checked')
+        if st != 'supported': P.append(f'claim {i} is "{st}"')
+    return P
 def approved(scn, hist):
     """a person signed the video, or (after the first reviewed posts) a person signed every claim in it"""
     if scn.get('audited_by'): return True, f'read by {scn["audited_by"]}'
@@ -77,8 +88,13 @@ def check(scn, hist=None, posting=False):
     # a person who dives has read it
     ok, why = approved(scn, hist)
     if not ok: (E if posting else W).append('not approved for posting: ' + why)
+    for p in facts(scn): (E if posting else W).append('fact check: ' + p)
     return E, W
 if __name__ == '__main__':
+    if sys.argv[1:2] == ['--fact-check']:
+        if len(sys.argv) != 5 or sys.argv[2] not in ('pass', 'fail'): raise SystemExit('python engine/check.py --fact-check pass|fail FILE "short note"')
+        f = Path(sys.argv[3]); s = json.loads(f.read_text()); s['fact_check'] = {'result': sys.argv[2], 'date': dt.date.today().isoformat(), 'note': sys.argv[4], 'words': words_hash(s)}
+        f.write_text(json.dumps(s, indent=1, ensure_ascii=False) + '\n'); print(s['id'], sys.argv[2]); sys.exit()
     posting = '--posting' in sys.argv; bad = 0
     for f in [a for a in sys.argv[1:] if not a.startswith('--')]:
         E, W = check(json.loads(Path(f).read_text()), history(), posting); bad += bool(E); print(('FAIL ' if E else 'ok   ') + f); [print('   error:', e) for e in E]; [print('   note: ', w) for w in W]

@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import build, check
 ROOT = Path(__file__).resolve().parent.parent; Q = ROOT / 'scenarios/queue'; PUB = ROOT / 'public/media'
 def stamp(scn, mode):   # the same words, drawing code and voice give the same file, so nothing is rendered twice
-    C = json.loads((ROOT / 'config.json').read_text()); h = hashlib.sha256(); h.update(json.dumps({k: v for k, v in scn.items() if k not in ('audited_by', 'claims', 'sources', 'caption', 'pinned_comment')}, sort_keys=True).encode())
+    C = json.loads((ROOT / 'config.json').read_text()); h = hashlib.sha256(); h.update(json.dumps({k: v for k, v in scn.items() if k not in ('audited_by', 'fact_check', 'claims', 'sources', 'caption', 'pinned_comment')}, sort_keys=True).encode())
     for f in sorted((ROOT / 'engine').rglob('*')):
         if f.suffix in ('.js', '.mjs', '.html', '.webp') or f.name in ('sound.py', 'voice.py'): h.update(f.read_bytes())
     h.update(json.dumps([C['voice'], C['accounts'][scn['account']]['voice_id'], C['channel']['name'], mode]).encode()); return h.hexdigest()[:20]

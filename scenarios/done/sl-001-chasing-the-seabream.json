@@ -257,5 +257,11 @@
   "Seabream eyes sit on the sides of the head, which gives a very wide field of view (general fish biology).",
   "Fish returning to a still diver is the principle behind aspetto and agguato. Practice knowledge: have a diver confirm the wording."
  ],
- "audited_by": "channel owner, by instruction in chat on 2026-12-30 (facts not checked by an experienced diver)"
+ "audited_by": "channel owner, by instruction in chat on 2026-12-30 (facts not checked by an experienced diver)",
+ "fact_check": {
+  "result": "fail",
+  "date": "2026-12-30",
+  "note": "No wrong advice: not chasing and no sudden moves are well supported. But the return of a scared gilthead is disputed and shown as normal. Would need softer wording under the new rule. Scheduled by the owner before this check existed.",
+  "words": "441ddc5de258dc41"
+ }
 }

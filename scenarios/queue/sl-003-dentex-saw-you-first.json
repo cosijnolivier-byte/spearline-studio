@@ -241,5 +241,11 @@
  ],
  "sources": [
   "Dentex behaviour and practical range are practice knowledge. Have a diver confirm: 'rarely swim straight at you' and 'from six metres you will probably miss'."
- ]
+ ],
+ "fact_check": {
+  "result": "fail",
+  "date": "2026-12-30",
+  "note": "Dentex do come straight at a waiting diver. Range depends on the gun. The turn may be the moment to shoot. Rewrite.",
+  "words": "55597473ac321f79"
+ }
 }

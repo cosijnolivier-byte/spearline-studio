@@ -26,7 +26,7 @@ The home is a GitHub repository with the contents of this folder. **The reposito
 | `data/comments.json` | corrections, local names and species requests from viewers |
 | `engine/` | drawing, voice, sound, checks, learning |
 
-References: `strategy.md` (the master strategy), `scenario-guide.md` (how to write a scenario file), `formats.md` (story skeletons), `posting.md` (captions, Metricool, metrics), `setup.md` (first-time setup), `tasks.md` (the scheduled tasks), `evidence.md` (the research behind it), `ai-clips.md` (the other way to make footage).
+References: `strategy.md` (the master strategy), `scenario-guide.md` (how to write a scenario file), `formats.md` (story skeletons), `posting.md` (captions, Metricool, metrics), `setup.md` (first-time setup), `fact-check.md` (checking every statement before posting), `tasks.md` (the scheduled tasks), `evidence.md` (the research behind it), `ai-clips.md` (the other way to make footage).
 
 If the repository is not set up yet, follow `references/setup.md` with the person.
 
@@ -36,9 +36,10 @@ If the repository is not set up yet, follow `references/setup.md` with the perso
 2. **Measure.** For every post older than 72 hours without numbers, get them from Metricool (`references/posting.md`). Save them as JSON and run `python engine/learn.py add numbers.json`.
 3. **Decide.** Run `python engine/learn.py plan`. Follow `make_next`: it applies the rules of the strategy (sequels, proven formats, pauses, one test at a time). If you deviate, write why in the commit message.
 4. **Write** enough scenarios to have two days in stock, so four videos at two a day. Never more than three days ahead: hosted files are removed after 8 days, and learnings should reach the next videos.
-5. **Check.** `python engine/check.py scenarios/queue/*.json`. Fix every error and read every note.
-6. **Look.** `python engine/build.py FILE --stills`, then open `out/NAME/sheet.jpg`. The picture must show what the voice says. Text may not cover the fish. Fix before pushing.
-7. **Push.** The `render` workflow adds the voice, renders, checks and hosts the files. It takes about 5 minutes a video.
+5. **Fact check.** Follow `references/fact-check.md` for every new or changed video. Search the web for every statement and also for the opposite. Record it with `python engine/check.py --fact-check pass|fail FILE "note"`. Rewrite what fails.
+6. **Check.** `python engine/check.py scenarios/queue/*.json`. Fix every error and read every note.
+7. **Look.** `python engine/build.py FILE --stills`, then open `out/NAME/sheet.jpg`. The picture must show what the voice says. Text may not cover the fish. Fix before pushing.
+8. **Push.** The `render` workflow adds the voice, renders, checks and hosts the files. It takes about 5 minutes a video.
 
 ## The daily run: post
 
@@ -54,6 +55,7 @@ If nothing is approved for a slot, leave the slot empty and say so. An empty slo
 
 - **Never dive alone, never glorify long breath-holds, never teach shooting a fish you cannot reach, identify or measure.** The mistake may be shown. It may not look heroic.
 - **No invented facts.** Every teaching claim is listed in the scenario's `claims` and lives in `data/claims.json`. A new claim gets a new line there with `approved_by` empty. Only a person fills in `approved_by` and `audited_by`. You never do.
+- **No post without a passed fact check.** It comes on top of a person's approval and never replaces it. You run the fact check. You never give the approval.
 - **No invented numbers, no legal sizes, seasons or protected status without an official source** in `sources`, checked that same week.
 - **No spots.** Habitat types only. No reef names, coordinates or landmarks.
 - **Rescue steps and first aid** are out until a certified freediving instructor has written the wording.
