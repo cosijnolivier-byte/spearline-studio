@@ -93,7 +93,7 @@
     "min_posts_for_a_median": 5
   },
   "hosting": {
-    "base_url": "https://cosijnolivier-byte.github.io/spearline-studio",
+    "base_url": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages",
     "keep_days": 8
   }
 }

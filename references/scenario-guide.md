@@ -20,6 +20,7 @@ A scenario is one JSON file in `scenarios/queue/`, named `sl-012-short-name.json
 | `claims`, `sources` | claim ids from `data/claims.json`, and where the facts come from |
 | `sequel_of`, `ported_from` | id of the earlier video |
 | `audited_by` | only a person fills this in |
+| `fact_check` | written by `check.py --fact-check`, never by hand. See `fact-check.md` |
 | `shots` | the film, below |
 
 ## Shots
@@ -75,6 +76,7 @@ A `surface` shot. One line to remember, then "This is Spearline." and one questi
 
 ```
 python engine/check.py scenarios/queue/*.json          rules
+python engine/check.py --fact-check pass FILE "note"   record the fact check (or: fail)
 python engine/build.py FILE --stills                    contact sheet, half a minute
 python engine/build.py FILE --draft-voice               full video with the free voice (English)
 python engine/build.py FILE                             full video with ElevenLabs

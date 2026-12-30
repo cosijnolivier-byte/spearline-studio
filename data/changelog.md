@@ -9,3 +9,4 @@ One line per change: date, what, why, the number behind it.
 - 2026-12-30: SL-001 and SL-002 approved by the channel owner in chat. Claims C01 to C06 stay open: no diver has checked them.
 - 2026-12-30: Fact check added as a fixed step (references/fact-check.md) and as a block on posting. Reason: the first check of three pilots found an error in SL-002 and one in SL-003.
 - 2026-12-30: SL-002 taken off the schedule and back to the queue. The approval was for the old words, so it needs a new one after the rewrite.
+- 2026-12-30: Video links now go straight to the gh-pages branch. Tested with Metricool, GitHub Pages is not needed.

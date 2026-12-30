@@ -44,7 +44,7 @@ If the repository is not set up yet, follow `references/setup.md` with the perso
 ## The daily run: post
 
 1. Pull, then fetch the `gh-pages` branch and read `media/latest.json`. If a file failed, read the error, fix the scenario and push again.
-2. For the next free slots of each active account, take videos with `approved: true` and `voice` that is not `none` or `draft`.
+2. For the next free slots of each active account, take videos with `approved: true`, a passed fact check and `voice` that is not `none` or `draft`.
 3. Schedule in Metricool with the caption, cover, first comment, and the AI label on (`references/posting.md`).
 4. Run `python engine/make_queue.py done ID WHEN SLOT METRICOOL_ID`, commit and push. This refuses anything that is not approved. Do not work around it.
 5. Tell the person in three lines: what is scheduled, what waits for approval, what you learned.
