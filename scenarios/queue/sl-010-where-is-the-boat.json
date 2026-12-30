@@ -1,0 +1,244 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-010",
+ "slug": "where-is-the-boat",
+ "title": "You hear a boat. You don't know where it is",
+ "format": "science",
+ "topic": "safety",
+ "hook": "myth_statement",
+ "mechanic": "where-is-the-boat",
+ "species": "sarago",
+ "fish_cm": 28,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Where is *the boat?*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "boat",
+   "boat": false,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "heart",
+     1.0
+    ]
+   ],
+   "say": [
+    {
+     "v": "You hear a boat, but you can't tell where it is.",
+     "s": "You hear a boat.\n*Where is it?*"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "boat": false,
+   "guess": 0.1,
+   "sfx": [
+    [
+     "tick",
+     0.1
+    ],
+    [
+     "tick",
+     0.3
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     0.7
+    ]
+   ],
+   "say": [
+    {
+     "v": "Left? Right? Behind you?",
+     "s": "Left? Right? *Behind you?*"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "bars": [
+    [
+     "In air",
+     0.23,
+     "340 m/s",
+     "p0+0.2"
+    ],
+    [
+     "In water",
+     1,
+     "1,500 m/s",
+     "p0+1.2"
+    ]
+   ],
+   "sfx": [
+    [
+     "tick",
+     "p0+0.2"
+    ],
+    [
+     "whoosh",
+     "p0+1.2"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Sound travels more than four times faster in water.",
+     "s": "Sound is *4 times faster*\nin water"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "bars": [
+    [
+     "Gap on land",
+     1,
+     "easy to place",
+     "p0+0.4"
+    ],
+    [
+     "Gap underwater",
+     0.23,
+     "almost gone",
+     "p1+1.6"
+    ]
+   ],
+   "sfx": [
+    [
+     "tick",
+     "p0+0.4"
+    ],
+    [
+     "tock",
+     "p1+1.6"
+    ]
+   ],
+   "say": [
+    {
+     "v": "On land, it hits one ear just before the other.",
+     "s": "The gap *between your ears*"
+    },
+    {
+     "v": "That tells you the direction. Underwater, the gap almost disappears.",
+     "s": "That gap *is the direction*"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "boat": false,
+   "guess": 0,
+   "say": [
+    {
+     "v": "So the boat seems to be everywhere.",
+     "s": "So it seems to be\n*everywhere*"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "pass": true,
+   "up": true,
+   "sfx": [
+    [
+     "heart",
+     0.2
+    ],
+    [
+     "heart",
+     1.0
+    ]
+   ],
+   "say": [
+    {
+     "v": "And you're on your way up.",
+     "s": "And you're *on your way up*"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "float": true,
+   "boat": false,
+   "sfx": [
+    [
+     "ping",
+     "p0+0.8"
+    ]
+   ],
+   "say": [
+    {
+     "v": "That's why you dive with a float and a flag,",
+     "s": "A *float and a flag*"
+    },
+    {
+     "v": "and stay close to them.",
+     "s": "and *stay close*"
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "catch": false,
+   "say": [
+    {
+     "v": "And why your buddy watches the water, not a fish.",
+     "s": "Your buddy *watches the\nwater*, not a fish"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "pass": true,
+   "float": true,
+   "say": [
+    {
+     "v": "Your ears say it's there. They can't say where.",
+     "s": "You hear *it*,\nnot *where* it is"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "float": true,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "What was your closest call with a boat?",
+     "s": "Your *closest call*\nwith a boat?"
+    }
+   ]
+  }
+ ],
+ "caption": "You hear a boat, but you can't tell where it is.\n\nSound moves more than four times faster in water than in air.\nThe tiny delay between your two ears, which tells you the direction, almost disappears.\nSo use a float and a flag, stay close to them, and let your buddy watch the surface.\n\nSend this to everyone you dive with.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat was your closest call with a boat?\n\n#spearfishing #freediving #pescasub #divesafety #spearline",
+ "pinned_comment": "What do you do to make boats see you? Your answer could help someone here.",
+ "claims": [
+  "C31",
+  "C32"
+ ],
+ "sources": [
+  "https://www.sciencedaily.com/releases/2022/05/220524100521.htm",
+  "https://www.researchgate.net/publication/224556935_Enabling_Humans_to_Hear_the_Direction_of_Sounds_Underwater-_Experiments_and_Preliminary_Results",
+  "https://reefwander.com/guides/hearing-underwater/"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "229bc140d1949d10"
+ }
+}

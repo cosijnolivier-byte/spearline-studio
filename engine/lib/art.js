@@ -21,7 +21,7 @@ window.W ||= {};
   const B0 = [.011, .050, .080, .106, .129, .149, .164, .175, .181, .183, .179, .170, .157, .139, .118, .096, .076, .060, .050, .048, .053];
   const D = [.011, .033, .046, .058, .068, .075, .080, .082, .082, .079, .074, .067, .059, .050, .041, .032, .025, .019, .015, .012, .008];
   const ease = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
-  W.SPECIES = { sarago: { deep: 1, cm: [12, 45] }, orata: { deep: .93, cm: [20, 60] }, dentice: { deep: .80, cm: [30, 90] } };
+  W.SPECIES = { sarago: { deep: 1, cm: [12, 45] }, orata: { deep: .93, cm: [20, 60] }, dentice: { deep: .80, cm: [30, 90] }, fasciato: { deep: .97, cm: [15, 45] }, tanuta: { deep: .98, cm: [15, 50] } };
   let T = T0, B = B0, SP = 'sarago', SPOTS = [];
   W.setFish = n => { if (!W.SPECIES[n]) throw Error('no artwork yet for "' + n + '" (use ' + Object.keys(W.SPECIES).join(', ') + ')'); SP = n; const k = W.SPECIES[n].deep; T = T0.map(x => x * k); B = B0.map(x => x * k); const g = FX.rng(41); SPOTS = Array.from({ length: 46 }, () => [.24 + g() * .54, -.82 + g() * .95, .5 + g() * .5]); };
   W.breamAt = o => {   // the projector: s 0 snout to 1 tail root, v -1 back to 1 belly, side 1 or -1
@@ -33,7 +33,7 @@ window.W ||= {};
   };
   W.bream = (c, o) => {
     const P = W.breamAt(o), { ca, sa, off, pr, at } = P, L = o.L, mist = o.mist ?? .12;
-    const sil = SP === 'dentice' ? [168, 190, 202] : SP === 'orata' ? [205, 216, 214] : W.rgb(W.col('silver')), bar = W.rgb(W.col('bar')), sea = W.rgb(W.col('ground')), deep = W.rgb(W.col('deep')), lit = W.rgb(W.col('lit')), gold = W.rgb(W.col('accent'));
+    const sil = SP === 'tanuta' ? [120, 134, 146] : SP === 'fasciato' ? [196, 202, 190] : SP === 'dentice' ? [168, 190, 202] : SP === 'orata' ? [205, 216, 214] : W.rgb(W.col('silver')), bar = W.rgb(W.col('bar')), sea = W.rgb(W.col('ground')), deep = W.rgb(W.col('deep')), lit = W.rgb(W.col('lit')), gold = W.rgb(W.col('accent'));
     const mix = (p, q, k) => [p[0] + (q[0] - p[0]) * k, p[1] + (q[1] - p[1]) * k, p[2] + (q[2] - p[2]) * k];
     const css = (q, al = 1) => { q = mix(q, sea, mist); return 'rgba(' + (q[0] | 0) + ',' + (q[1] | 0) + ',' + (q[2] | 0) + ',' + al + ')'; };
     const poly = (pts, fill, line, lw) => { c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath(); if (fill) { c.fillStyle = fill; c.fill(); } if (line) { c.strokeStyle = line; c.lineWidth = lw; c.stroke(); } };
@@ -84,6 +84,8 @@ window.W ||= {};
         for (const g of C1) dk = Math.max(dk, Math.exp(-Math.pow((vv - g) / .0135, 2)) * .82); for (const g of C2) dk = Math.max(dk, Math.exp(-Math.pow((vv - g) / .010, 2)) * .34);
         dk *= fade; dk = Math.max(dk, ease(.805, .835, s) * (1 - ease(.905, .935, s)) * (1 - ease(.15, .62, v)) * .95, (1 - ease(.02, .085, s)) * .42, ease(.10, .02, 0) * 0, Math.exp(-Math.pow((s - .222 + .035 * v * v) / .008, 2)) * ease(-.75, -.4, v) * (1 - ease(.2, .6, v)) * .55);
         if (SP === 'orata') { const e = (1 - ease(.02, .07, s)) * .3; q0 = mix(q0, [250, 196, 40], ease(-.42, -.62, v) * Math.exp(-Math.pow((s - .088) / .016, 2)) * .95); q0 = mix(q0, bar, .10 * Math.max(0, Math.sin(v * 30)) * ease(.26, .34, s) * (1 - ease(.0, .5, v))); dk = e; }
+        if (SP === 'fasciato') { q0 = mix(q0, [206, 176, 84], .20 * Math.max(0, Math.sin(v * 34)) * ease(.26, .34, s)); dk = Math.max((1 - ease(.02, .085, s)) * .30, Math.exp(-Math.pow((vv - .268 + .05 * v) / .030, 2)) * (1 - ease(.05, .42, v)) * .96, ease(.80, .83, s) * (1 - ease(.92, .95, s)) * .97); }
+        if (SP === 'tanuta') { q0 = mix(q0, [70, 84, 104], .35 * Math.max(0, Math.sin(v * 26)) * ease(.26, .34, s)); dk = (1 - ease(.02, .09, s)) * .3; }
         if (SP === 'dentice') { q0 = mix(q0, [62, 98, 132], ease(.1, .95, -v) * .62); q0 = mix(q0, [206, 150, 140], ease(.05, .5, v) * (1 - ease(.18, .34, s)) * .34); dk = (1 - ease(.02, .07, s)) * .26; }
         q0 = mix(q0, bar, dk);
         const sc = s > .2 ? 1 + .035 * Math.sin(v * 16 + 1.2) * ease(.2, .3, s) : 1, li = (.46 + .76 * dif) * sc;

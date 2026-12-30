@@ -324,22 +324,23 @@
    ]
   },
   {
-   "type": "surface",
-   "catch": false,
-   "tail": 0.7,
+   "type": "eye",
+   "tail": 0.6,
+   "sfx": [
+    [
+     "heart",
+     0.6
+    ]
+   ],
    "say": [
     {
-     "v": "This is Spearline.",
-     "s": ""
-    },
-    {
-     "v": "What would you change first?",
-     "s": "What would you\nchange first?"
+     "v": "What keeps you invisible down there?",
+     "s": "What keeps you *invisible*\ndown there?"
     }
    ]
   }
  ],
- "caption": "Fish can tell you're a spearfisher. Often before you get close.\n\nScientists approached 1,328 fish in the north-western Mediterranean, once dressed as a snorkeler and once as a spearfisher.\nWhite seabream fled from the spearfisher earlier.\nNobody knows yet if it is the gun, the suit or the fins.\n\nSend this to the buddy who always blames his aim.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat would you change first: gun, suit or fins?\n\nStudy: Sbragaglia et al. 2018, ICES Journal of Marine Science.\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "caption": "Fish can tell you're a spearfisher. Often before you get close.\n\nScientists approached 1,328 fish in the north-western Mediterranean, once dressed as a snorkeler and once as a spearfisher.\nWhite seabream fled from the spearfisher earlier.\nNobody knows yet if it is the gun, the suit or the fins.\n\nSend this to the buddy who always blames his aim.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat keeps you invisible down there?\n\nStudy: Sbragaglia et al. 2018, ICES Journal of Marine Science.\n\n#spearfishing #freediving #pescasub #seabream #spearline",
  "pinned_comment": "Experienced divers: have you ever changed your suit, fins or gun colour and seen a difference?",
  "claims": [
   "C21",
@@ -354,7 +355,7 @@
  "fact_check": {
   "result": "pass",
   "date": "2026-12-30",
-  "note": "Every line checked against the study. The gun itself is not proven, and the script says so. Range is attributed to the researchers.",
-  "words": "c94b9cd0829bcbae"
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "988a95628b3dfbb4"
  }
 }

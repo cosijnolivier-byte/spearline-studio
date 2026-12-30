@@ -1,0 +1,187 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-014",
+ "slug": "seen-from-below",
+ "title": "This is what a fish sees when you swim over it",
+ "format": "science",
+ "topic": "fish_senses",
+ "hook": "myth_statement",
+ "mechanic": "seen-from-below",
+ "species": "sarago",
+ "fish_cm": 28,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Seen *from below*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "window",
+   "in": 0.1,
+   "to": 560,
+   "over_s": 2.4,
+   "r": 390,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "heart",
+     1.4
+    ]
+   ],
+   "say": [
+    {
+     "v": "This is what a fish sees when you swim over it.",
+     "s": "What a fish sees when\nyou *swim over it*"
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "in": -3,
+   "to": 560,
+   "r": 470,
+   "say": [
+    {
+     "v": "A black shape in a bright window.",
+     "s": "A *black shape* in\na bright window"
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "r": 380,
+   "say": [
+    {
+     "v": "From below, the whole sky fits in one bright circle.",
+     "s": "The whole sky fits in\n*one circle*"
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "r": 300,
+   "sfx": [
+    [
+     "ping",
+     0.5
+    ]
+   ],
+   "say": [
+    {
+     "v": "Around that circle, the surface is a mirror.",
+     "s": "Around it: *a mirror*"
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "in": 0.3,
+   "to": 600,
+   "over_s": 1.6,
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ],
+   "say": [
+    {
+     "v": "Swim into it, and you block the light.",
+     "s": "Swim in, and you\n*block the light*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    120
+   ],
+   "px": 920,
+   "reef": false,
+   "say": [
+    {
+     "v": "You can hardly be more obvious.",
+     "s": "You can't be\n*more obvious*"
+    }
+   ]
+  },
+  {
+   "type": "fishview",
+   "from": 4,
+   "to": 9,
+   "say": [
+    {
+     "v": "So don't drop straight down on top of it.",
+     "s": "So *don't drop* right\non top of it"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "meters": 3,
+   "pose": "side",
+   "gun": "low",
+   "fish": "side_on",
+   "range": false,
+   "say": [
+    {
+     "v": "Go down to one side, and come in low.",
+     "s": "Go down beside it.\n*Come in low.*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 3.6,
+   "pose": "side",
+   "gun": "low",
+   "fish": "hold",
+   "say": [
+    {
+     "v": "Down there, you have the reef behind you, not the sky.",
+     "s": "The *reef* behind you,\nnot the sky"
+    }
+   ]
+  },
+  {
+   "type": "window",
+   "r": 400,
+   "in": 0.2,
+   "to": 560,
+   "over_s": 3.2,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "You spot a good fish. Where do you start your dive?",
+     "s": "You spot a good fish.\n*Where do you go down?*"
+    }
+   ]
+  }
+ ],
+ "caption": "This is what a fish sees when you swim over it.\n\nLooking up, the whole sky fits in one bright circle, about 97 degrees wide.\nAround that circle, a calm surface looks like a mirror.\nInside it, you are a dark shape against the light.\nBeside the fish and low, you have the reef behind you instead.\n\nSend this to the buddy who dives right on top of them.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nYou spot a good fish. Where do you start your dive?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Experienced divers: how far to the side do you go down?",
+ "claims": [
+  "C36",
+  "C37"
+ ],
+ "sources": [
+  "https://spark.iop.org/snells-window",
+  "https://en.wikipedia.org/wiki/Snell%27s_window",
+  "https://www.spearfactor.com/post/how-to-stalk-fish-the-approach-the-stop-and-the-shot"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "bb7ea8eae6746750"
+ }
+}

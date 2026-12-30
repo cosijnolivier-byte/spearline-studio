@@ -1,0 +1,289 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-009",
+ "slug": "born-male",
+ "title": "The biggest gilthead was probably born male",
+ "format": "science",
+ "topic": "fish_life",
+ "hook": "myth_statement",
+ "mechanic": "born-male",
+ "species": "orata",
+ "fish_cm": 45,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "*He* became *she*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    180,
+    158
+   ],
+   "px": 900,
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "This big gilthead was probably a male once.",
+     "s": "This big gilthead was\nprobably *a male once*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    150,
+    120
+   ],
+   "px": 920,
+   "sfx": [
+    [
+     "ping",
+     0.4
+    ]
+   ],
+   "say": [
+    {
+     "v": "Now she's a mother.",
+     "s": "Now she's *a mother*"
+    }
+   ]
+  },
+  {
+   "type": "grow",
+   "sp": "orata",
+   "cm": [
+    8,
+    24
+   ],
+   "years": [
+    0,
+    2
+   ],
+   "k": 17,
+   "tags": [
+    [
+     "MALE",
+     0.2
+    ]
+   ],
+   "say": [
+    {
+     "v": "Most gilthead start life as males.",
+     "s": "Most start life\nas *males*"
+    }
+   ]
+  },
+  {
+   "type": "grow",
+   "sp": "orata",
+   "cm": [
+    24,
+    38
+   ],
+   "years": [
+    2,
+    3
+   ],
+   "k": 17,
+   "tags": [
+    [
+     "MALE",
+     0
+    ],
+    [
+     "FEMALE",
+     "p1"
+    ]
+   ],
+   "sfx": [
+    [
+     "ping",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Then, somewhere past thirty centimetres,",
+     "s": "Somewhere past *30 cm*"
+    },
+    {
+     "v": "he becomes a she.",
+     "s": "*he becomes she*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    180,
+    165
+   ],
+   "stat": [
+    0,
+    80000,
+    "",
+    "eggs a day",
+    0.2
+   ],
+   "y": 1240,
+   "px": 760,
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "ping",
+     1.2
+    ]
+   ],
+   "say": [
+    {
+     "v": "She can lay up to eighty thousand eggs in one day.",
+     "s": "In *one day*, up to"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    165,
+    190
+   ],
+   "px": 920,
+   "sfx": [
+    [
+     "tick",
+     0.2
+    ]
+   ],
+   "say": [
+    {
+     "v": "And do that for up to four months.",
+     "s": "For up to *4 months*"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "orata",
+    "cm": 24,
+    "label": "MOSTLY MALE"
+   },
+   "b": {
+    "sp": "orata",
+    "cm": 48,
+    "label": "MOSTLY FEMALE",
+    "at": "p1"
+   },
+   "k": 16,
+   "ya": 800,
+   "yb": 1260,
+   "say": [
+    {
+     "v": "So the small ones are mostly males,",
+     "s": "Small: *mostly males*"
+    },
+    {
+     "v": "and the big ones mostly females.",
+     "s": "Big: *mostly females*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    180,
+    200
+   ],
+   "px": 900,
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "If you only take the biggest,",
+     "s": "Only take the biggest?"
+    },
+    {
+     "v": "you mostly take the mothers.",
+     "s": "You mostly take\n*the mothers*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 3,
+   "gun": "low",
+   "fish": [
+    {
+     "at": 0.3,
+     "do": "side_on"
+    }
+   ],
+   "say": [
+    {
+     "v": "Something to think about when she turns side-on.",
+     "s": "Think about that when\nshe *turns side-on*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    180,
+    170
+   ],
+   "px": 900,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "What do you call this fish where you dive?",
+     "s": "What do you *call this fish*\nwhere you dive?"
+    }
+   ]
+  }
+ ],
+ "caption": "This big gilthead was probably a male once.\n\nMost gilthead seabream start as males, at about 20 to 30 cm.\nLater, usually past 30 cm and around the third year, they become females.\nA female can lay 20,000 to 80,000 eggs a day, for up to four months.\n\nSend this to the buddy who only wants the biggest one.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat do you call this fish where you dive?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
+ "pinned_comment": "Orata, dorada, tsipoura, orada, dourada... what is it called on your coast?",
+ "claims": [
+  "C29",
+  "C30"
+ ],
+ "sources": [
+  "https://www.fao.org/fishery/culturedspecies/sparus_aurata/en?lang=en",
+  "https://www.fishbase.se/summary/1164",
+  "https://www.nature.com/articles/s42003-018-0122-7"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "d3a6ff598aa4c244"
+ }
+}

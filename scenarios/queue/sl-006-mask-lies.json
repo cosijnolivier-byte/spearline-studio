@@ -1,0 +1,246 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-006",
+ "slug": "mask-lies",
+ "title": "That fish is smaller than you think",
+ "format": "science",
+ "topic": "human_senses",
+ "hook": "myth_statement",
+ "mechanic": "mask-lies",
+ "species": "orata",
+ "fish_cm": 30,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Your mask *lies*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "mask",
+   "cm": [
+    40,
+    30
+   ],
+   "looks": 0.5,
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "That fish is smaller than you think.",
+     "s": "That fish is *smaller*\nthan you think"
+    }
+   ]
+  },
+  {
+   "type": "mask",
+   "cm": [
+    40,
+    30
+   ],
+   "looks": 0,
+   "real": "p0+1.0",
+   "sfx": [
+    [
+     "thump",
+     "p0+1.0"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Your mask makes it look a third bigger.",
+     "s": "Your mask makes it\nlook *a third bigger*"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "bars": [
+    [
+     "In your mask",
+     1,
+     "40 cm",
+     "p0"
+    ],
+    [
+     "On the boat",
+     0.75,
+     "30 cm",
+     "p1"
+    ]
+   ],
+   "sfx": [
+    [
+     "tick",
+     "p0"
+    ],
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Forty centimetres in your mask.",
+     "s": "Same fish"
+    },
+    {
+     "v": "Thirty on the boat."
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "looks": [
+    3,
+    "p0+0.6"
+   ],
+   "is": [
+    4,
+    "p1"
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "It looks closer too. Three metres?",
+     "s": "It looks *closer* too"
+    },
+    {
+     "v": "It's really four.",
+     "s": "It's really *4 metres*"
+    }
+   ]
+  },
+  {
+   "type": "mask",
+   "cm": [
+    40,
+    30
+   ],
+   "bars": false,
+   "say": [
+    {
+     "v": "Light bends when it passes from the water into the air in your mask.",
+     "s": "Light *bends* on its way\ninto your mask"
+    }
+   ]
+  },
+  {
+   "type": "reach",
+   "meters": 4,
+   "sfx": [
+    [
+     "tock",
+     0.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "So a good shot can fall short.",
+     "s": "So a good shot\ncan *fall short*"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "orata",
+    "cm": 40,
+    "label": "WHAT YOU SAW"
+   },
+   "b": {
+    "sp": "orata",
+    "cm": 30,
+    "label": "WHAT YOU SHOT",
+    "at": "p1"
+   },
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "yb": 1300,
+   "say": [
+    {
+     "v": "And a fish that looked big enough,",
+     "s": "It looked *big enough*"
+    },
+    {
+     "v": "turns out too small.",
+     "s": "It *wasn't*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 3.2,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "leave",
+     "meters": 5,
+     "over": 2
+    }
+   ],
+   "tail": 0.25,
+   "say": [
+    {
+     "v": "So when it looks just big enough,",
+     "s": "Looks *just* big enough?"
+    },
+    {
+     "v": "it probably isn't.",
+     "s": "It *probably isn't*"
+    }
+   ]
+  },
+  {
+   "type": "mask",
+   "cm": [
+    40,
+    30
+   ],
+   "looks": 9,
+   "bars": false,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "How do you judge the size before you shoot?",
+     "s": "How do you judge size\n*before you shoot?*"
+    }
+   ]
+  }
+ ],
+ "caption": "That fish is smaller than you think.\n\nA flat mask makes things look about a third bigger and a quarter closer.\n40 cm in your mask can be 30 cm on the boat.\n3 metres can really be 4.\nFar away or in murky water, your brain can also get it wrong the other way.\n\nSend this to the buddy whose fish always shrink on the boat.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nHow do you judge the size before you shoot?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
+ "pinned_comment": "Experienced divers: do you compare the fish with something, like your gun or your hand?",
+ "claims": [
+  "C24",
+  "C25"
+ ],
+ "sources": [
+  "https://scubaevolution.co.za/blogs/dive-science/why-everything-looks-bigger-and-closer-underwater",
+  "https://rubicon-foundation.org/xmlui/handle/123456789/8674",
+  "https://www.underseanaturalist.com/blog/getting-focused-underwater-some-light-reading"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "4ef68594bfeb2c76"
+ }
+}

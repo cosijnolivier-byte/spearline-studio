@@ -1,0 +1,194 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-012",
+ "slug": "fish-in-this-picture",
+ "title": "There is a fish in this picture",
+ "format": "science",
+ "topic": "fish_senses",
+ "hook": "myth_statement",
+ "mechanic": "fish-in-this-picture",
+ "species": "orata",
+ "fish_cm": 38,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Find *the fish*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "flash",
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "There's a fish in this picture.",
+     "s": "There's *a fish*\nin this picture"
+    }
+   ]
+  },
+  {
+   "type": "flash",
+   "flash": 0.35,
+   "sfx": [
+    [
+     "ping",
+     0.35
+    ],
+    [
+     "whoosh",
+     0.3
+    ]
+   ],
+   "say": [
+    {
+     "v": "Now you see it.",
+     "s": "*Now* you see it"
+    }
+   ]
+  },
+  {
+   "type": "plates",
+   "sfx": [
+    [
+     "tick",
+     0.4
+    ]
+   ],
+   "say": [
+    {
+     "v": "Its skin is full of tiny crystals that work like mirrors.",
+     "s": "Its skin is full of\n*tiny mirrors*"
+    }
+   ]
+  },
+  {
+   "type": "plates",
+   "say": [
+    {
+     "v": "They send back the light around it.",
+     "s": "They send back\n*the light around it*"
+    }
+   ]
+  },
+  {
+   "type": "flash",
+   "say": [
+    {
+     "v": "So from the side, a silver fish looks like water.",
+     "s": "From the side it\n*looks like water*"
+    }
+   ]
+  },
+  {
+   "type": "flash",
+   "flash": "p0+0.5",
+   "sfx": [
+    [
+     "ping",
+     "p0+0.5"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Until it turns.",
+     "s": "*Until it turns*"
+    }
+   ]
+  },
+  {
+   "type": "count",
+   "number": 46,
+   "unit": "fish in the same picture",
+   "say": [
+    {
+     "v": "So you don't see every fish that's there.",
+     "s": ""
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "yaw": [
+    180,
+    95
+   ],
+   "px": 900,
+   "say": [
+    {
+     "v": "You mostly see the ones that move.",
+     "s": "You see the ones\n*that move*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 6,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "side_on"
+    }
+   ],
+   "sfx": [
+    [
+     "ping",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "So stop looking for a fish.",
+     "s": "Stop looking for *a fish*"
+    },
+    {
+     "v": "Look for the flash.",
+     "s": "Look for *the flash*"
+    }
+   ]
+  },
+  {
+   "type": "flash",
+   "flash": 1.6,
+   "tail": 0.7,
+   "sfx": [
+    [
+     "ping",
+     1.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "What gives a fish away to you first?",
+     "s": "What *gives a fish away*\nto you first?"
+    }
+   ]
+  }
+ ],
+ "caption": "There is a fish in this picture.\n\nSilver fish have tiny crystals in their skin that reflect light like mirrors.\nFrom the side they send back the light around them, so they blend into the water.\nWhen the fish turns, you see a flash.\n\nSend this to the buddy who says there are no fish here.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat gives a fish away to you first?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
+ "pinned_comment": "Flash, shadow, tail or movement: what do you spot first?",
+ "claims": [
+  "C34"
+ ],
+ "sources": [
+  "https://phys.org/news/2008-01-mystery-metallic-sheen-fish.html",
+  "https://theconversation.com/invisible-fish-could-light-the-way-to-better-optical-devices-10267",
+  "https://www.nature.com/articles/s41598-025-15570-z"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "c40c4e57f21e46db"
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-008",
+ "slug": "red-gloves",
+ "title": "At 15 metres your red gloves aren't red",
+ "format": "science",
+ "topic": "human_senses",
+ "hook": "myth_statement",
+ "mechanic": "red-gloves",
+ "species": "orata",
+ "fish_cm": 36,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Red *disappears*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "colour",
+   "depth": [
+    0,
+    15
+   ],
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "At fifteen metres, your red gloves aren't red.",
+     "s": "At 15 metres your red\ngloves *aren't red*"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    15,
+    16
+   ],
+   "say": [
+    {
+     "v": "They turn dark and dull.",
+     "s": "They turn *dark and dull*"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    0,
+    5
+   ],
+   "items": [
+    [
+     "#e3262b",
+     "RED"
+    ],
+    [
+     "#f07a1c",
+     "ORANGE"
+    ],
+    [
+     "#f2cf2a",
+     "YELLOW"
+    ],
+    [
+     "#2f78e0",
+     "BLUE"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Water swallows red light first.",
+     "s": "Water swallows\n*red light first*"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    5,
+    10
+   ],
+   "items": [
+    [
+     "#e3262b",
+     "RED"
+    ],
+    [
+     "#f07a1c",
+     "ORANGE"
+    ],
+    [
+     "#f2cf2a",
+     "YELLOW"
+    ],
+    [
+     "#2f78e0",
+     "BLUE"
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p0+0.6"
+    ]
+   ],
+   "say": [
+    {
+     "v": "By ten metres, most of it is gone.",
+     "s": "*10 metres:* most of it\nis gone"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    10,
+    28
+   ],
+   "items": [
+    [
+     "#e3262b",
+     "RED"
+    ],
+    [
+     "#f07a1c",
+     "ORANGE"
+    ],
+    [
+     "#f2cf2a",
+     "YELLOW"
+    ],
+    [
+     "#2f78e0",
+     "BLUE"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Then orange, then yellow. Blue lasts the longest.",
+     "s": "Then orange, then yellow.\n*Blue lasts*"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    16,
+    16
+   ],
+   "lamp": "p1",
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ],
+    [
+     "ping",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Switch on a torch,",
+     "s": "Switch on a torch"
+    },
+    {
+     "v": "and the red is back.",
+     "s": "and *the red is back*"
+    }
+   ]
+  },
+  {
+   "type": "eye",
+   "say": [
+    {
+     "v": "Can a fish see red? Gilthead react to light from violet to red.",
+     "s": "Gilthead react to light\nfrom *violet to red*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "orata",
+   "mist": 0.35,
+   "yaw": [
+    180,
+    150
+   ],
+   "say": [
+    {
+     "v": "But deep down, there's hardly any red left to see.",
+     "s": "But there's *hardly any\nred* left to see"
+    }
+   ]
+  },
+  {
+   "type": "kit",
+   "kind": "spearo",
+   "tags": [
+    [
+     "JUST DARK",
+     "suit",
+     "p1",
+     5.4
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "So your bright red gear isn't bright down there.",
+     "s": "Bright red gear?"
+    },
+    {
+     "v": "It's just dark.",
+     "s": "Down there it's *dark*"
+    }
+   ]
+  },
+  {
+   "type": "colour",
+   "depth": [
+    3,
+    14
+   ],
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "What colour do you dive in, and does it work?",
+     "s": "What colour do you dive in,\n*and does it work?*"
+    }
+   ]
+  }
+ ],
+ "caption": "At 15 metres your red gloves aren't red any more.\n\nWater takes red light first. In clear water most of it is gone by about 10 metres.\nOrange and yellow follow. Blue goes the deepest.\nIn murky water it happens faster.\nA torch brings the red straight back.\n\nSend this to the buddy with the brightest gear.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat colour do you dive in, and does it work?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
+ "pinned_comment": "Camo, black or something bright: what has worked for you, and at what depth?",
+ "claims": [
+  "C27",
+  "C28"
+ ],
+ "sources": [
+  "https://scubaevolution.co.za/blogs/dive-science/why-colours-disappear-underwater-the-physics-of-light-and-depth",
+  "https://royalsocietypublishing.org/rspb/article/281/1790/20141211/77262/Red-fluorescence-increases-with-depth-in-reef",
+  "https://www.nature.com/articles/s41598-021-94355-6"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "68f319a42e26ff33"
+ }
+}

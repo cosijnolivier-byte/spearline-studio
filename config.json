@@ -3,7 +3,7 @@
     "name": "Spearline",
     "timezone": "Europe/Amsterdam",
     "ai_label": true,
-    "say_brand_at_end": true
+    "say_brand_at_end": false
   },
   "accounts": {
     "spearline": {
@@ -61,11 +61,11 @@
   },
   "video": {
     "aim_seconds": [
-      35,
+      27,
       45
     ],
     "allow_seconds": [
-      28,
+      23,
       75
     ]
   },

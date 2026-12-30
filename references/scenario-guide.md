@@ -100,3 +100,12 @@ No key at hand? Save each line as `out/NAME/voice/shot-0.mp3`, `shot-1.mp3` and 
 ## Not possible yet
 
 Holes with fish inside, posidonia, foam, drop-offs, torch, grouper, sea bass, amberjack, a second diver up close, duck dives from the side. Those ideas are marked `needs_art` in the backlog.
+
+## Endings (rule since 30 December 2026)
+- No "This is Spearline." and no app. End with one question about the viewer's own dives, such as "What keeps you invisible down there?"
+- The last picture shows the fish or the fact, never an empty scene.
+- A clear call to action comes later, when several videos have done well.
+
+## Scenes added on 30 December 2026
+`hero` one big fish (`px` size, `yaw`, `ear`, `line`, `stat`, `tags`) · `duo` two fish to scale · `colour` colour lost with depth · `mask` looks and is, through a mask · `gap` distance looks and is · `follow` two divers and a school · `boat` sound, float and flag · `bars` compare numbers · `window` the sky from below · `thermo` warm and cold water · `flash` hidden fish that flashes · `plates` mirrors in the skin · `grow` size and age · `water` clear and green (`life` adds fish) · `plankton` · `days` distance over time.
+Never use the key `size` for a fish: it sets the size of the text.

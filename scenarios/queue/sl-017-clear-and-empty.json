@@ -1,0 +1,180 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-017",
+ "slug": "clear-and-empty",
+ "title": "The clearest water can be the emptiest",
+ "format": "science",
+ "topic": "conditions",
+ "hook": "myth_statement",
+ "mechanic": "clear-and-empty",
+ "species": "sarago",
+ "fish_cm": 28,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Clear and *empty*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "water",
+   "life": true,
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "The clearest water can be the emptiest.",
+     "s": "The *clearest* water can be\nthe *emptiest*"
+    }
+   ]
+  },
+  {
+   "type": "plankton",
+   "sfx": [
+    [
+     "bubbles",
+     0.3
+    ]
+   ],
+   "say": [
+    {
+     "v": "Green water often isn't dirty. It's alive.",
+     "s": "Green isn't always dirty.\n*It's alive*"
+    }
+   ]
+  },
+  {
+   "type": "plankton",
+   "say": [
+    {
+     "v": "These are tiny plants: phytoplankton.",
+     "s": "Tiny plants:\n*phytoplankton*"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "split": false,
+   "green": true,
+   "life": true,
+   "say": [
+    {
+     "v": "Small animals eat them, small fish eat those, and bigger fish follow.",
+     "s": "Small animals eat them.\n*Fish follow*"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "split": false,
+   "green": false,
+   "sfx": [
+    [
+     "tock",
+     0.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "Blue water has very little of it.",
+     "s": "Blue water has\n*very little*"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "split": false,
+   "green": false,
+   "life": true,
+   "say": [
+    {
+     "v": "That's why the Mediterranean is so clear. It's low on nutrients.",
+     "s": "That's why the\nMediterranean is *so clear*"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "life": true,
+   "names": [
+    "CLEAR",
+    "GREEN"
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "So great visibility is beautiful,",
+     "s": "Great visibility:\n*beautiful*"
+    },
+    {
+     "v": "but it's no promise of fish.",
+     "s": "but *no promise* of fish"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "split": false,
+   "green": true,
+   "say": [
+    {
+     "v": "And murky after rain can just be mud.",
+     "s": "After rain? It can\n*just be mud*"
+    }
+   ]
+  },
+  {
+   "type": "surface",
+   "catch": false,
+   "say": [
+    {
+     "v": "If you can't see your buddy, don't dive.",
+     "s": "Can't see your buddy?\n*Don't dive*"
+    }
+   ]
+  },
+  {
+   "type": "water",
+   "life": true,
+   "names": [
+    "CLEAR",
+    "GREEN"
+   ],
+   "tail": 0.7,
+   "say": [
+    {
+     "v": "Clear and empty, or green and alive: what do you pick?",
+     "s": "Clear or green:\n*what do you pick?*"
+    }
+   ]
+  }
+ ],
+ "caption": "The clearest water can be the emptiest.\n\nGreen water is often full of phytoplankton, the start of the food chain.\nThe Mediterranean is so clear because it is low in nutrients, so little of it grows.\nGood visibility is great for diving, but it is no promise of fish.\nMurky water after rain can simply be mud. If you can't see your buddy, don't dive.\n\nSend this to the buddy who only dives in blue water.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nClear and empty, or green and alive: what do you pick?\n\n#spearfishing #freediving #pescasub #underwater #spearline",
+ "pinned_comment": "How many metres of visibility do you want before you get in?",
+ "claims": [
+  "C43"
+ ],
+ "sources": [
+  "https://thesea.org/mediterranean-sea/",
+  "https://underwater.journeys.cy/logbook/cyprus-clearest-water-mediterranean",
+  "https://fuelgae.eu/why-is-the-aegean-so-blue/"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "e6d3639a81c50bbf"
+ }
+}

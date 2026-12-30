@@ -9,7 +9,7 @@ const HERE = dirname(fileURLToPath(import.meta.url)), [file, outdir, mode = 'vid
 const scn = JSON.parse(readFileSync(file)), voice = voiceFile && existsSync(voiceFile) ? JSON.parse(readFileSync(voiceFile)).shots : {};
 mkdirSync(outdir, { recursive: true });
 (0, eval)(readFileSync(join(HERE, 'lib/timeline.js'), 'utf8'));
-const cfgFile = join(HERE, '../config.json'); scn.brand ??= existsSync(cfgFile) ? JSON.parse(readFileSync(cfgFile)).channel.name : '';
+const cfgFile = join(HERE, '../config.json'); scn.brand ??= existsSync(cfgFile) ? (c => c.say_brand_at_end ? c.name : '')(JSON.parse(readFileSync(cfgFile)).channel) : '';
 const tl = globalThis.buildTimeline(scn, voice); writeFileSync(join(outdir, 'timeline.json'), JSON.stringify(tl, null, 1));
 if (mode === 'timeline') { console.log(JSON.stringify({ seconds: tl.dur, shots: tl.shots.map(s => [s.type, s.start, s.dur]) })); process.exit(0); }
 async function browserLib() { const spots = ['playwright', 'playwright-core']; try { spots.push(...['playwright', 'playwright-core'].map(n => join(execSync('npm root -g').toString().trim(), n, 'index.mjs'))); } catch {} for (const s of spots) { try { return (await import(s.startsWith('/') ? pathToFileURL(s).href : s)).chromium; } catch {} } console.error('Playwright is missing. Run: npm install && npx playwright install chromium'); process.exit(2); }

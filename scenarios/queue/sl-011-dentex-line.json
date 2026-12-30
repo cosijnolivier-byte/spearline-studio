@@ -1,0 +1,238 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-011",
+ "slug": "dentex-line",
+ "title": "In summer, dentex follow an invisible line",
+ "format": "science",
+ "topic": "fish_behaviour",
+ "hook": "myth_statement",
+ "mechanic": "dentex-line",
+ "species": "dentice",
+ "fish_cm": 60,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "The *invisible* line",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "thermo",
+   "line": [
+    1130,
+    1130
+   ],
+   "names": false,
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "In summer, dentex follow an invisible line.",
+     "s": "In summer, dentex follow\nan *invisible line*"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1130,
+    1150
+   ],
+   "fish": false,
+   "sfx": [
+    [
+     "tick",
+     0.3
+    ],
+    [
+     "tick",
+     1.0
+    ]
+   ],
+   "say": [
+    {
+     "v": "Warm water on top, cold water below.",
+     "s": "Warm on top.\n*Cold below.*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    180,
+    160
+   ],
+   "px": 960,
+   "say": [
+    {
+     "v": "Scientists tagged dentex in a Spanish reserve, and tracked them for two summers.",
+     "s": "Tagged and tracked for\n*two summers*"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    980,
+    1330
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.5
+    ]
+   ],
+   "say": [
+    {
+     "v": "When the line went down, they went down.",
+     "s": "The line goes *down*?\nSo do they"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1330,
+    960
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.4
+    ]
+   ],
+   "say": [
+    {
+     "v": "When it came up, they came up.",
+     "s": "It comes *up*?\nSo do they"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1200,
+    1200
+   ],
+   "n": 8,
+   "sfx": [
+    [
+     "ping",
+     0.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "They stayed on the warm side.",
+     "s": "They stay on\n*the warm side*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    20,
+    -10
+   ],
+   "mist": 0.2,
+   "px": 880,
+   "say": [
+    {
+     "v": "In winter the line is gone, and so is the pattern.",
+     "s": "Winter: no line,\n*no pattern*"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1300,
+    1300
+   ],
+   "diver": [
+    900,
+    1330
+   ],
+   "fish": false,
+   "sfx": [
+    [
+     "tock",
+     1.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "So notice where the cold hits your face.",
+     "s": "Notice where the *cold*\nhits your face"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1050,
+    1050
+   ],
+   "n": 6,
+   "say": [
+    {
+     "v": "Below that, you may be too deep for them.",
+     "s": "Below it you may be\n*too deep*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    180,
+    196
+   ],
+   "px": 900,
+   "say": [
+    {
+     "v": "This was one reserve. Your coast can be different.",
+     "s": "*One reserve.*\nYours may differ"
+    }
+   ]
+  },
+  {
+   "type": "thermo",
+   "line": [
+    1150,
+    1180
+   ],
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "How deep is the cold line where you dive?",
+     "s": "How deep is the *cold line*\nwhere you dive?"
+    }
+   ]
+  }
+ ],
+ "caption": "In summer, dentex follow an invisible line.\n\nIt is the thermocline, the border between warm water on top and cold water below.\nResearchers tracked tagged dentex in the Medes Islands reserve, Spain.\nIn summer the fish stayed on the warm side and moved up and down with the line.\nIn winter there was no line, and no clear pattern.\n\nSend this to the buddy who always goes too deep.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nHow deep is the cold line where you dive?\n\n#spearfishing #freediving #pescasub #dentex #spearline",
+ "pinned_comment": "Do you find dentex above or below the cold? Tell us your coast and the month.",
+ "claims": [
+  "C33"
+ ],
+ "sources": [
+  "https://www.nature.com/articles/s41598-017-00576-z",
+  "https://web.ub.edu/en/web/actualitat/w/changes-in-water-temperature-have-an-impact-on-the-dentex-in-medes-islands"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "539da84fb201dc92"
+ }
+}

@@ -128,3 +128,6 @@ The numbers of yesterday choose the video of tomorrow, for each account on its o
 | AI-generated 3D clips or this engine? | This engine | Same diver, true scale and right number of fish every time, no cost per clip. The clip prompts are kept in `ai-clips.md` |
 | A person checks every video? | The first 6, then every new claim once | Keeps the audit from the strategy, and still lets it run daily |
 | "Your buddy hasn't surfaced" script | Parked | It gives rescue instructions. A certified instructor has to write those lines |
+
+## Week 1 plan: "What the fish knows, and you don't"
+31 December 2026 to 6 January 2027, two a day at 12:00 and 18:30 (Amsterdam), SL-005 to SL-018. One surprising, sourced fact per video, then one question about the viewer's own experience. No brand line and no app. After 72 hours compare the subjects: fish senses, human senses, fish life, species, safety.

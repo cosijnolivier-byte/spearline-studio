@@ -16,3 +16,4 @@ One line per change: date, what, why, the number behind it.
 - 2026-12-30: SL-002 and SL-003 moved to scenarios/rework after failing the fact check.
 - 2026-12-30: YouTube and TikTok (spearline) connected by the owner. SL-001 goes there on 30 December 18:30, SL-005 on 31 December 12:00. The owner told Claude in chat to approve these posts. No diver has checked SL-005.
 - 2026-12-30: AI label off on YouTube and TikTok at the owner's request, their rules exempt clear animation with a generic voice. Still on for Instagram, whose rule covers realistic AI voices.
+- 2026-12-30: 13 new videos (SL-006 to SL-018), 16 new scenes, new endings without a brand line, better line breaks. SL-005 got a new ending.

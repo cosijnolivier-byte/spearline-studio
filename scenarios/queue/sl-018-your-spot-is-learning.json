@@ -1,0 +1,246 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-018",
+ "slug": "your-spot-is-learning",
+ "title": "Your favourite spot is learning",
+ "format": "science",
+ "topic": "fish_behaviour",
+ "hook": "myth_statement",
+ "mechanic": "your-spot-is-learning",
+ "species": "sarago",
+ "fish_cm": 32,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Your spot *learns*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "days",
+   "steps": [
+    [
+     "DAY 1",
+     0.12,
+     0
+    ]
+   ],
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "Your favourite spot is learning.",
+     "s": "Your favourite spot\n*is learning*"
+    }
+   ]
+  },
+  {
+   "type": "days",
+   "steps": [
+    [
+     "DAY 1",
+     0.12,
+     0
+    ],
+    [
+     "LATER",
+     0.62,
+     "p1"
+    ]
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "At first, they let you come close.",
+     "s": "At first, they\n*let you close*"
+    },
+    {
+     "v": "Later, they don't.",
+     "s": "Later, *they don't*"
+    }
+   ]
+  },
+  {
+   "type": "reach",
+   "meters": 1.6,
+   "calm": true,
+   "kind": "snorkeler",
+   "sign": "CLOSED FOR FISHING",
+   "say": [
+    {
+     "v": "On some Pacific islands, villages close a reef for a while.",
+     "s": "Pacific villages\n*close a reef*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    110
+   ],
+   "px": 920,
+   "say": [
+    {
+     "v": "The fish calm down.",
+     "s": "The fish *calm down*"
+    }
+   ]
+  },
+  {
+   "type": "days",
+   "steps": [
+    [
+     "CLOSED",
+     0.1,
+     0
+    ],
+    [
+     "OPEN",
+     0.66,
+     "p1"
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ],
+    [
+     "whoosh",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Then the fishing starts again,",
+     "s": "Then fishing starts"
+    },
+    {
+     "v": "and some fish leave before a speargun can reach them.",
+     "s": "Some leave *out of\nspeargun range*"
+    }
+   ]
+  },
+  {
+   "type": "eye",
+   "say": [
+    {
+     "v": "Their behaviour showed the pressure better than counting fish did.",
+     "s": "Behaviour says more\nthan *counting fish*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 3.4,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "So your spot may not be empty.",
+     "s": "*Empty?* Maybe not"
+    },
+    {
+     "v": "It may be awake.",
+     "s": "It may be *awake*"
+    }
+   ]
+  },
+  {
+   "type": "days",
+   "steps": [
+    [
+     "TODAY",
+     0.62,
+     0
+    ],
+    [
+     "RESTED",
+     0.2,
+     0.8
+    ]
+   ],
+   "sfx": [
+    [
+     "ping",
+     0.9
+    ]
+   ],
+   "say": [
+    {
+     "v": "Maybe it needs a rest.",
+     "s": "Maybe it *needs a rest*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    150
+   ],
+   "px": 900,
+   "say": [
+    {
+     "v": "For how long? Nobody can promise that. Those were tropical reefs.",
+     "s": "How long? *Nobody can\npromise that*"
+    }
+   ]
+  },
+  {
+   "type": "days",
+   "steps": [
+    [
+     "",
+     0.4,
+     0
+    ]
+   ],
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "How long do you leave a good spot alone?",
+     "s": "How long do you *leave a\ngood spot alone?*"
+    }
+   ]
+  }
+ ],
+ "caption": "Your favourite spot is learning.\n\nOn Pacific reefs that were closed and then fished again, fish became harder to approach. Some left before a speargun could reach them.\nTheir wariness showed fishing pressure better than counting or measuring them did.\nSo a quiet spot may not be empty. The fish may just be careful.\nThose were tropical reefs, so nobody can promise how long your spot needs.\n\nSend this to the buddy who goes to the same rock every week.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nHow long do you leave a good spot alone?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "No spot names please. Just tell us how long you let it rest.",
+ "claims": [
+  "C44",
+  "C45"
+ ],
+ "sources": [
+  "https://www.researchgate.net/publication/313186013_Fish_wariness_is_a_more_sensitive_indicator_to_changes_in_fishing_pressure_than_abundance_length_or_biomass",
+  "https://scholars.nova.edu/en/publications/fishery-benefits-from-behavioural-modification-of-fishes-in-perio/",
+  "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.14796"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "c0f2904f9a7cde69"
+ }
+}

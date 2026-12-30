@@ -1,0 +1,229 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-007",
+ "slug": "this-fish-knows-you",
+ "title": "This fish may know who you are",
+ "format": "science",
+ "topic": "fish_senses",
+ "hook": "myth_statement",
+ "mechanic": "this-fish-knows-you",
+ "species": "tanuta",
+ "fish_cm": 28,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "It *knows* you",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "eye",
+   "lead": 0.05,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "heart",
+     0.9
+    ]
+   ],
+   "say": [
+    {
+     "v": "This fish may know who you are.",
+     "s": "This fish *may know*\nwho you are"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "n": 11,
+   "say": [
+    {
+     "v": "Scientists in Corsica tested wild black seabream.",
+     "s": "Tested on *wild* fish\nin Corsica"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "names": [
+    "FOOD",
+    "NOTHING"
+   ],
+   "n": 11,
+   "say": [
+    {
+     "v": "One diver had food.",
+     "s": "One diver had *food*"
+    },
+    {
+     "v": "The other had nothing.",
+     "s": "The other had *nothing*"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "names": [
+    "FOOD",
+    "NOTHING"
+   ],
+   "split": 0.7,
+   "n": 14,
+   "sfx": [
+    [
+     "ping",
+     0.8
+    ]
+   ],
+   "say": [
+    {
+     "v": "Soon, about seven in ten choices were right.",
+     "s": "*7 in 10* choices right"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "same": true,
+   "lost": true,
+   "n": 12,
+   "sfx": [
+    [
+     "tock",
+     "p0"
+    ],
+    [
+     "whoosh",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Then both divers put on the same gear.",
+     "s": "Then: *the same gear*"
+    },
+    {
+     "v": "And the fish were lost.",
+     "s": "The fish were *lost*"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "same": true,
+   "split": 0.75,
+   "n": 12,
+   "sfx": [
+    [
+     "ping",
+     "p0+1.2"
+    ]
+   ],
+   "say": [
+    {
+     "v": "But they kept watching, and they learned it again.",
+     "s": "But they *learned it again*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "tanuta",
+   "yaw": [
+    180,
+    140
+   ],
+   "px": 900,
+   "say": [
+    {
+     "v": "Same suit, same fins, same mask.",
+     "s": "Same suit. Same fins.\n*Same mask.*"
+    }
+   ]
+  },
+  {
+   "type": "fishview",
+   "from": 4.5,
+   "to": 8,
+   "say": [
+    {
+     "v": "What did they notice? Maybe the hair, maybe the way you move.",
+     "s": "Your hair? The way\n*you move?*"
+    },
+    {
+     "v": "Nobody knows yet.",
+     "s": "*Nobody knows* yet"
+    }
+   ]
+  },
+  {
+   "type": "follow",
+   "n": 9,
+   "say": [
+    {
+     "v": "It was only two divers, so it's no proof for all of us.",
+     "s": "Only *two divers* tested"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 2.8,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p0+1.2",
+     "do": "face",
+     "over": 0.5
+    },
+    {
+     "at": "p1+0.4",
+     "do": "bolt"
+    }
+   ],
+   "say": [
+    {
+     "v": "But that one fish that leaves as soon as you arrive?",
+     "s": "That fish that *always* leaves?"
+    },
+    {
+     "v": "Maybe it's personal.",
+     "s": "Maybe it's *personal*"
+    }
+   ]
+  },
+  {
+   "type": "eye",
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "Which fish do you swear remembers you?",
+     "s": "Which fish do you swear\n*remembers you?*"
+    }
+   ]
+  }
+ ],
+ "caption": "This fish may know who you are.\n\nResearchers in Corsica let wild black seabream choose between two divers. Only one gave food.\nIn different gear, about 7 in 10 choices were right.\nIn matching gear the fish lost track, and then learned it again.\nOnly two divers took part, so it does not prove that fish know everyone.\n\nSend this to the buddy that every fish avoids.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhich fish do you swear remembers you?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Has a fish ever treated you differently from your buddy? Tell us what happened.",
+ "claims": [
+  "C26"
+ ],
+ "sources": [
+  "https://doi.org/10.1098/rsbl.2026.0486",
+  "https://doi.org/10.1098/rsbl.2024.0558",
+  "https://www.earth.com/animals/wild-fish-learned-to-tell-two-divers-apart-even-with-both-in-matching-gear/"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "2570fc90d276a27b"
+ }
+}

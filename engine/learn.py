@@ -6,7 +6,7 @@ A post is only ever compared with the middle post (median) of its own account.""
 import datetime as dt, json, math, sys
 from pathlib import Path
 from statistics import median
-ROOT = Path(__file__).resolve().parent.parent; D = ROOT / 'data'; SPECIES = ['sarago', 'orata', 'dentice']
+ROOT = Path(__file__).resolve().parent.parent; D = ROOT / 'data'; SPECIES = ['sarago', 'orata', 'dentice', 'fasciato', 'tanuta']
 read = lambda n, d: json.loads((D / n).read_text()) if (D / n).exists() else d
 write = lambda n, x: (D / n).write_text(json.dumps(x, indent=1, ensure_ascii=False))
 WEIGHT = {'views': .35, 'shares': .30, 'saves': .15, 'comments': .10, 'follows': .10}      # views carry reach, the other four are per 1,000 views

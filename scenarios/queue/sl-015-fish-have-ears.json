@@ -1,0 +1,239 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-015",
+ "slug": "fish-have-ears",
+ "title": "Fish have ears, and you're loud",
+ "format": "science",
+ "topic": "fish_senses",
+ "hook": "myth_statement",
+ "mechanic": "fish-have-ears",
+ "species": "sarago",
+ "fish_cm": 30,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Fish *hear* you",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    170
+   ],
+   "px": 920,
+   "ear": 0.9,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "ping",
+     0.9
+    ]
+   ],
+   "say": [
+    {
+     "v": "Fish have ears. You just can't see them.",
+     "s": "Fish *have ears*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    176,
+    170
+   ],
+   "px": 1900,
+   "x": 990,
+   "y": 1180,
+   "ear": 0.1,
+   "waves": [
+    0.6,
+    1.6
+   ],
+   "sfx": [
+    [
+     "thump",
+     0.6
+    ],
+    [
+     "thump",
+     1.6
+    ]
+   ],
+   "say": [
+    {
+     "v": "Inside the head sit tiny stones that move with every sound.",
+     "s": "Tiny stones inside *move\nwith every sound*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    172
+   ],
+   "px": 900,
+   "line": 0.3,
+   "sfx": [
+    [
+     "ping",
+     0.5
+    ]
+   ],
+   "say": [
+    {
+     "v": "And along its side, it feels the water move.",
+     "s": "Its side *feels*\nthe water move"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    175
+   ],
+   "px": 820,
+   "line": 0,
+   "waves": [
+    0.4,
+    1.5
+   ],
+   "say": [
+    {
+     "v": "That feeling only works close by, about one or two body lengths.",
+     "s": "Only close by:\n*1 to 2 body lengths*"
+    }
+   ]
+  },
+  {
+   "type": "boat",
+   "boat": false,
+   "say": [
+    {
+     "v": "But hearing reaches much further.",
+     "s": "But *hearing*\nreaches further"
+    }
+   ]
+  },
+  {
+   "type": "kit",
+   "kind": "spearo",
+   "tags": [
+    [
+     "SLAP",
+     "fins",
+     "p1",
+     4.6
+    ],
+    [
+     "KNOCK",
+     "gun",
+     "p2",
+     4.8
+    ]
+   ],
+   "sfx": [
+    [
+     "thump",
+     "p1+0.3"
+    ],
+    [
+     "tock",
+     "p2+0.4"
+    ]
+   ],
+   "say": [
+    {
+     "v": "So think about your own noise.",
+     "s": "Your *own noise*"
+    },
+    {
+     "v": "Fins that slap the surface.",
+     "s": "Fins that *slap*"
+    },
+    {
+     "v": "A gun that knocks on rock.",
+     "s": "A gun on *rock*"
+    }
+   ]
+  },
+  {
+   "type": "fishview",
+   "from": 3.4,
+   "to": 8,
+   "say": [
+    {
+     "v": "You think you're sneaking up.",
+     "s": "You think you're\n*sneaking up*"
+    },
+    {
+     "v": "It may have heard you long ago.",
+     "s": "It may have *heard you\nlong ago*"
+    }
+   ]
+  },
+  {
+   "type": "side",
+   "meters": 3,
+   "pose": "side",
+   "gun": "low",
+   "fish": "side_on",
+   "say": [
+    {
+     "v": "So be quiet first,",
+     "s": "*Quiet* first"
+    },
+    {
+     "v": "and slow second.",
+     "s": "*Slow* second"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    165
+   ],
+   "px": 900,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "What noise scares your fish the most?",
+     "s": "What *noise* scares\nyour fish the most?"
+    }
+   ]
+  }
+ ],
+ "caption": "Fish have ears. You just can't see them.\n\nTiny stones in the inner ear move with sound. Most fish hear low sounds best.\nThe lateral line along the side feels water movement, but only at about one or two body lengths.\nSo a fin that slaps the surface or a gun on rock can give you away.\n\nSend this to the loudest diver you know.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat noise scares your fish the most?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "What did you change to become quieter in the water?",
+ "claims": [
+  "C38",
+  "C39"
+ ],
+ "sources": [
+  "https://dosits.org/animals/sound-reception/how-do-fish-hear/",
+  "https://fishing.info/species/fish-facts/do-fish-hear/"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "52db5432ef32852e"
+ }
+}

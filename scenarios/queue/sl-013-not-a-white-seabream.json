@@ -1,0 +1,262 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-013",
+ "slug": "not-a-white-seabream",
+ "title": "One of these is not a white seabream",
+ "format": "science",
+ "topic": "species",
+ "hook": "myth_statement",
+ "mechanic": "not-a-white-seabream",
+ "species": "sarago",
+ "fish_cm": 34,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "Which one *is it?*",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "duo",
+   "a": {
+    "sp": "sarago",
+    "cm": 34
+   },
+   "b": {
+    "sp": "fasciato",
+    "cm": 32
+   },
+   "k": 17,
+   "sfx": [
+    [
+     "swell",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "One of these is not a white seabream.",
+     "s": "One of these is *not*\na white seabream"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "sarago",
+    "cm": 34
+   },
+   "b": {
+    "sp": "fasciato",
+    "cm": 32
+   },
+   "k": 17.6,
+   "say": [
+    {
+     "v": "Same water, same size, same silver.",
+     "s": "Same water.\n*Same silver.*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    172
+   ],
+   "px": 960,
+   "tags": [
+    [
+     "THIN BARS",
+     "p0+1.2"
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p0+1.2"
+    ]
+   ],
+   "say": [
+    {
+     "v": "This is the white seabream: thin dark bars, and a black mark before the tail.",
+     "s": "*White seabream:*\nthin dark bars"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "fasciato",
+   "yaw": [
+    180,
+    172
+   ],
+   "px": 960,
+   "sfx": [
+    [
+     "whoosh",
+     0
+    ]
+   ],
+   "say": [
+    {
+     "v": "And this is the two-banded seabream.",
+     "s": "*Two-banded seabream*"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "sarago",
+    "cm": 34
+   },
+   "b": {
+    "sp": "fasciato",
+    "cm": 32
+   },
+   "k": 17,
+   "marks": [
+    [
+     1,
+     0.262,
+     -0.42,
+     0.15,
+     "p0+0.3"
+    ],
+    [
+     1,
+     0.87,
+     0,
+     0.12,
+     "p1"
+    ]
+   ],
+   "sfx": [
+    [
+     "tick",
+     "p0+0.3"
+    ],
+    [
+     "tick",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "One thick band behind the head.",
+     "s": "Thick band *behind the head*"
+    },
+    {
+     "v": "One at the tail.",
+     "s": "and one *at the tail*"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "sarago",
+    "cm": 34,
+    "label": "WHITE SEABREAM",
+    "lat": "p1"
+   },
+   "b": {
+    "sp": "fasciato",
+    "cm": 32,
+    "label": "TWO-BANDED",
+    "lat": "p0"
+   },
+   "k": 17,
+   "say": [
+    {
+     "v": "Two thick bands? Two-banded.",
+     "s": "2 thick bands:\n*two-banded*"
+    },
+    {
+     "v": "Many thin bars? White seabream.",
+     "s": "Many thin bars:\n*white seabream*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "sarago",
+   "yaw": [
+    180,
+    190
+   ],
+   "mist": 0.34,
+   "px": 900,
+   "say": [
+    {
+     "v": "Careful: sometimes the thin bars are very faint.",
+     "s": "Careful: the bars\ncan be *faint*"
+    }
+   ]
+  },
+  {
+   "type": "pov",
+   "meters": 2.8,
+   "pose": "side",
+   "gun": "low",
+   "fish": [
+    {
+     "at": "p1",
+     "do": "leave",
+     "meters": 5,
+     "over": 2
+    }
+   ],
+   "say": [
+    {
+     "v": "Rules can be different for each species.",
+     "s": "*Rules differ* per species"
+    },
+    {
+     "v": "So know which one it is before you shoot.",
+     "s": "Know it *before you shoot*"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "a": {
+    "sp": "sarago",
+    "cm": 34
+   },
+   "b": {
+    "sp": "fasciato",
+    "cm": 32
+   },
+   "k": 17,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "Which two fish do you always mix up?",
+     "s": "Which two fish do you\n*always mix up?*"
+    }
+   ]
+  }
+ ],
+ "caption": "One of these is not a white seabream.\n\nWhite seabream: several thin dark bars and a black mark before the tail.\nTwo-banded seabream: one thick black band behind the head and one at the tail.\nThe thin bars can be faint, so look at the head and the tail too.\n\nSend this to the buddy who calls everything a sargo.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhich two fish do you always mix up?\n\n#spearfishing #freediving #pescasub #seabream #spearline",
+ "pinned_comment": "Tell us which two species confuse you. We will animate the most asked pair.",
+ "claims": [
+  "C35"
+ ],
+ "sources": [
+  "https://archipelago.gr/diplodus-vulgaris/",
+  "https://www.subdiversion.es/en/species/vertebrates/perciformes/sea-breams/diplodus-vulgaris/",
+  "https://en.wikipedia.org/wiki/Diplodus_sargus"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "f516ce8affe20dcb"
+ }
+}

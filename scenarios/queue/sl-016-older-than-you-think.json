@@ -1,0 +1,295 @@
+{
+ "account": "spearline",
+ "language": "en",
+ "id": "SL-016",
+ "slug": "older-than-you-think",
+ "title": "This dentex could be 15 years old",
+ "format": "science",
+ "topic": "fish_life",
+ "hook": "myth_statement",
+ "mechanic": "older-than-you-think",
+ "species": "dentice",
+ "fish_cm": 70,
+ "habitat": "open water",
+ "country": null,
+ "cover_text": "How *old* is it?",
+ "env": {},
+ "pace": {
+  "lead": 0.06,
+  "tail": 0.12
+ },
+ "shots": [
+  {
+   "type": "grow",
+   "sp": "dentice",
+   "cm": [
+    14,
+    70
+   ],
+   "years": [
+    0,
+    15
+   ],
+   "k": 12.5,
+   "sfx": [
+    [
+     "swell",
+     0
+    ],
+    [
+     "ping",
+     1.8
+    ]
+   ],
+   "say": [
+    {
+     "v": "This dentex could be fifteen years old.",
+     "s": "This dentex could be\n*15 years old*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    180,
+    165
+   ],
+   "stat": [
+    0,
+    36,
+    "",
+    "years old",
+    0.2
+   ],
+   "y": 1230,
+   "px": 860,
+   "sfx": [
+    [
+     "ping",
+     1.1
+    ]
+   ],
+   "say": [
+    {
+     "v": "The oldest one on record was thirty-six.",
+     "s": "*Oldest* on record"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    178,
+    172
+   ],
+   "px": 1500,
+   "x": 880,
+   "y": 1180,
+   "ear": 0.4,
+   "sfx": [
+    [
+     "tick",
+     0.4
+    ]
+   ],
+   "say": [
+    {
+     "v": "You can read its age from tiny stones in its ears.",
+     "s": "Its age is written\n*in its ears*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    176,
+    172
+   ],
+   "px": 2100,
+   "x": 1060,
+   "y": 1240,
+   "ear": 0,
+   "sfx": [
+    [
+     "tick",
+     0.3
+    ],
+    [
+     "tick",
+     0.7
+    ],
+    [
+     "tick",
+     1.1
+    ]
+   ],
+   "say": [
+    {
+     "v": "They grow a new ring every year, like a tree.",
+     "s": "*A new ring* every year"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "bars": [
+    [
+     "40 cm",
+     0.27,
+     "about 4 years",
+     "p0+0.8"
+    ],
+    [
+     "60 cm",
+     0.66,
+     "about 10 years",
+     "p1"
+    ],
+    [
+     "70 cm",
+     1,
+     "15 years or more",
+     "p2"
+    ]
+   ],
+   "y0": 600,
+   "sfx": [
+    [
+     "tick",
+     "p0+0.8"
+    ],
+    [
+     "tick",
+     "p1"
+    ],
+    [
+     "tock",
+     "p2"
+    ]
+   ],
+   "say": [
+    {
+     "v": "Around Mallorca, a forty-centimetre dentex was about four.",
+     "s": "Dentex around *Mallorca*"
+    },
+    {
+     "v": "Sixty centimetres, about ten."
+    },
+    {
+     "v": "Seventy, fifteen or more."
+    }
+   ]
+  },
+  {
+   "type": "grow",
+   "sp": "dentice",
+   "cm": [
+    60,
+    72
+   ],
+   "years": [
+    10,
+    16
+   ],
+   "k": 12,
+   "say": [
+    {
+     "v": "So the last centimetres take the longest.",
+     "s": "The *last* ones\ntake the longest"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    20,
+    40
+   ],
+   "mist": 0.15,
+   "px": 880,
+   "tags": [
+    [
+     "VULNERABLE",
+     "p0+1.6"
+    ]
+   ],
+   "sfx": [
+    [
+     "tock",
+     "p0+1.6"
+    ]
+   ],
+   "say": [
+    {
+     "v": "And in the Mediterranean, dentex is listed as vulnerable.",
+     "s": "In the *Mediterranean*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    180,
+    140
+   ],
+   "px": 920,
+   "sfx": [
+    [
+     "tock",
+     "p1"
+    ]
+   ],
+   "say": [
+    {
+     "v": "A big dentex isn't just a big fish.",
+     "s": "Not just *a big fish*"
+    },
+    {
+     "v": "It's a survivor.",
+     "s": "*A survivor*"
+    }
+   ]
+  },
+  {
+   "type": "hero",
+   "sp": "dentice",
+   "yaw": [
+    20,
+    4
+   ],
+   "px": 860,
+   "x": 500,
+   "dx": 50,
+   "tail": 0.6,
+   "say": [
+    {
+     "v": "What's the biggest fish you ever let go?",
+     "s": "What's the biggest fish\nyou ever *let go?*"
+    }
+   ]
+  }
+ ],
+ "caption": "This dentex could be 15 years old.\n\nThe oldest one on record was estimated at 36 years.\nScientists count the yearly rings in its ear stones, like a tree.\nBy the growth curves from Mallorca, 40 cm is about 4 years, 60 cm about 10 and 70 cm 15 or more.\nGrowth differs per area and per fish.\nDentex is listed as Vulnerable in the Mediterranean.\n\nSend this to the buddy with the trophy photo.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat's the biggest fish you ever let go?\n\n#spearfishing #freediving #pescasub #dentex #spearline",
+ "pinned_comment": "And why did you let it go? We want to hear those stories.",
+ "claims": [
+  "C40",
+  "C41",
+  "C42"
+ ],
+ "sources": [
+  "https://onlinelibrary.wiley.com/doi/10.1111/jfb.12816",
+  "https://doi.org/10.12681/mms.1156",
+  "https://hal.inria.fr/tel-01305681v1"
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-30",
+  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
+  "words": "b3918b8a7065e19a"
+ }
+}
