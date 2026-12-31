@@ -1,0 +1,13 @@
+{
+ "stamp": "63b0c44bb2d6a525968e",
+ "seconds": 59.6,
+ "mb": 49.5,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-004",
+ "account": "spearline",
+ "file": "sl-004-you-forgot-your-air.json",
+ "video": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-004-you-forgot-your-air.mp4",
+ "cover": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-004-you-forgot-your-air.jpg",
+ "approved": false,
+ "approval": "one of the first 6 on spearline (0 posted): a person has to read it and fill in audited_by"
+}

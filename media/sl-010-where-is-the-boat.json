@@ -1,0 +1,13 @@
+{
+ "stamp": "0c534d85805409ebc9c2",
+ "seconds": 35.0,
+ "mb": 31.1,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-010",
+ "account": "spearline",
+ "file": "sl-010-where-is-the-boat.json",
+ "video": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-010-where-is-the-boat.mp4",
+ "cover": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-010-where-is-the-boat.jpg",
+ "approved": false,
+ "approval": "claims still waiting for a diver: C31, C32"
+}

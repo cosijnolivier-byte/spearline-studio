@@ -1,0 +1,13 @@
+{
+ "stamp": "8efb2fd04aebe2db7dc5",
+ "seconds": 61.0,
+ "mb": 51.9,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-002",
+ "account": "spearline",
+ "file": "sl-002-pulled-too-early.json",
+ "video": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-002-pulled-too-early.mp4",
+ "cover": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-002-pulled-too-early.jpg",
+ "approved": false,
+ "approval": "one of the first 6 on spearline (0 posted): a person has to read it and fill in audited_by"
+}

@@ -1,0 +1,13 @@
+{
+ "stamp": "e15b9746a20d2c21b76c",
+ "seconds": 30.3,
+ "mb": 27.6,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-009",
+ "account": "spearline",
+ "file": "sl-009-born-male.json",
+ "video": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-009-born-male.mp4",
+ "cover": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-009-born-male.jpg",
+ "approved": false,
+ "approval": "claims still waiting for a diver: C29, C30"
+}

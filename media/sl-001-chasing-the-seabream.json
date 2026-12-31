@@ -1,0 +1,13 @@
+{
+ "stamp": "7882163f2f4ee09f3678",
+ "seconds": 64.8,
+ "mb": 55.2,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-001",
+ "account": "spearline",
+ "file": "sl-001-chasing-the-seabream.json",
+ "video": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-001-chasing-the-seabream.mp4",
+ "cover": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-001-chasing-the-seabream.jpg",
+ "approved": false,
+ "approval": "one of the first 6 on spearline (0 posted): a person has to read it and fill in audited_by"
+}

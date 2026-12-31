@@ -1,0 +1,13 @@
+{
+ "stamp": "070b210059d09e6618de",
+ "seconds": 63.5,
+ "mb": 54.3,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-003",
+ "account": "spearline",
+ "file": "sl-003-dentex-saw-you-first.json",
+ "video": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-003-dentex-saw-you-first.mp4",
+ "cover": "https://cosijnolivier-byte.github.io/spearline-studio/media/sl-003-dentex-saw-you-first.jpg",
+ "approved": false,
+ "approval": "one of the first 6 on spearline (0 posted): a person has to read it and fill in audited_by"
+}

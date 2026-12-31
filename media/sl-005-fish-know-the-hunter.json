@@ -1,0 +1,13 @@
+{
+ "stamp": "e9d4227a17bfebef5205",
+ "seconds": 43.4,
+ "mb": 38.7,
+ "voice": "elevenlabs or own recording",
+ "id": "SL-005",
+ "account": "spearline",
+ "file": "sl-005-fish-know-the-hunter.json",
+ "video": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-005-fish-know-the-hunter.mp4",
+ "cover": "https://raw.githubusercontent.com/cosijnolivier-byte/spearline-studio/gh-pages/media/sl-005-fish-know-the-hunter.jpg",
+ "approved": true,
+ "approval": "read by channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
+}
