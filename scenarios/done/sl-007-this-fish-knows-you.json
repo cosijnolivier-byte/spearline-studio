@@ -219,5 +219,12 @@
   "https://doi.org/10.1098/rsbl.2026.0486",
   "https://doi.org/10.1098/rsbl.2024.0558",
   "https://www.earth.com/animals/wild-fish-learned-to-tell-two-divers-apart-even-with-both-in-matching-gear/"
- ]
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "2570fc90d276a27b"
+ },
+ "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
 }

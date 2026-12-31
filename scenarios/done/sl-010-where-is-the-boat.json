@@ -234,5 +234,12 @@
   "https://www.sciencedaily.com/releases/2022/05/220524100521.htm",
   "https://www.researchgate.net/publication/224556935_Enabling_Humans_to_Hear_the_Direction_of_Sounds_Underwater-_Experiments_and_Preliminary_Results",
   "https://acousticstoday.org/issues/2022AT/Spring2022/files/basic-html/page27.html"
- ]
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "04a91e657909d385"
+ },
+ "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
 }

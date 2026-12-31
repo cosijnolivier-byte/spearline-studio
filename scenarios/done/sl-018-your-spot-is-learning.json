@@ -236,5 +236,12 @@
   "https://www.researchgate.net/publication/313186013_Fish_wariness_is_a_more_sensitive_indicator_to_changes_in_fishing_pressure_than_abundance_length_or_biomass",
   "https://scholars.nova.edu/en/publications/fishery-benefits-from-behavioural-modification-of-fishes-in-perio/",
   "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.14796"
- ]
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "c0f2904f9a7cde69"
+ },
+ "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
 }

@@ -233,5 +233,12 @@
   "https://www.scielo.br/j/abo/a/YdHyvkYC66YDpWj4jqXgB7k/",
   "https://apps.dtic.mil/sti/tr/pdf/AD0752976.pdf",
   "https://scubageek.com/articles/wwwbigr"
- ]
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "c7918df579e1c7ce"
+ },
+ "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
 }

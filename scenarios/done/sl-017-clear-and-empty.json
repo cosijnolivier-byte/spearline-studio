@@ -170,5 +170,12 @@
   "https://thesea.org/mediterranean-sea/",
   "https://underwater.journeys.cy/logbook/cyprus-clearest-water-mediterranean",
   "https://fuelgae.eu/why-is-the-aegean-so-blue/"
- ]
+ ],
+ "fact_check": {
+  "result": "pass",
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "e6d3639a81c50bbf"
+ },
+ "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
 }
