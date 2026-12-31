@@ -285,11 +285,5 @@
   "https://onlinelibrary.wiley.com/doi/10.1111/jfb.12816",
   "https://doi.org/10.12681/mms.1156",
   "https://hal.inria.fr/tel-01305681v1"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "b3918b8a7065e19a"
- }
+ ]
 }

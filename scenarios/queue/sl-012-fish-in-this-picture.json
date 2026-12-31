@@ -184,11 +184,5 @@
   "https://phys.org/news/2008-01-mystery-metallic-sheen-fish.html",
   "https://theconversation.com/invisible-fish-could-light-the-way-to-better-optical-devices-10267",
   "https://www.nature.com/articles/s41598-025-15570-z"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "c40c4e57f21e46db"
- }
+ ]
 }

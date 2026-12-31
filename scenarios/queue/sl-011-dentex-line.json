@@ -228,11 +228,5 @@
  "sources": [
   "https://www.nature.com/articles/s41598-017-00576-z",
   "https://web.ub.edu/en/web/actualitat/w/changes-in-water-temperature-have-an-impact-on-the-dentex-in-medes-islands"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "539da84fb201dc92"
- }
+ ]
 }

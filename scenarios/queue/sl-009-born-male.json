@@ -279,11 +279,5 @@
   "https://www.fao.org/fishery/culturedspecies/sparus_aurata/en?lang=en",
   "https://www.fishbase.se/summary/1164",
   "https://www.nature.com/articles/s42003-018-0122-7"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "5424c5dcf36a6dce"
- }
+ ]
 }

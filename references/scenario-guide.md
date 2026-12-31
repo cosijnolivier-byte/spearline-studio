@@ -115,3 +115,4 @@ Never use the key `size` for a fish: it sets the size of the text.
 - Another place (the eye, the mask, the surface, looking up) is a clean cut.
 - Words appear at once, without moving.
 - Two shots of the same scene go on from where the first one stopped (`SCENES_CARRY`).
+- `engine/steady.py` measures every frame of the finished file. `build.py` refuses a video whose background jumps anywhere else than at a move to another place. A new scene that is drawn in open water goes in the OPEN list in both `lib/shots.js` and `steady.py`, and uses `sea()` and `W.floor` without its own camera.

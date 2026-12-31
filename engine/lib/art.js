@@ -203,7 +203,7 @@ W.floor = (c, d, f) => {   // the ledge close to us, and its seagrass
 W.bubbles = (c, t, x, y, n, seed, s = 1) => { const r = FX.rng(seed), C = W.tones(); for (let i = 0; i < n; i++) { const t0 = r() * .5, v = 240 + r() * 200, q = t - t0, R = (4 + r() * 11) * s, dx = (r() - .5) * 60 * s; if (q <= 0 || q > 2.6) continue; const px = x + dx + Math.sin(q * 6 + i) * 12 * s, py = y - v * q * s, a = Math.min(1, q * 8) * Math.max(0, 1 - q / 2.6); c.strokeStyle = FX.rgba(C.light, .8 * a); c.lineWidth = 2; c.fillStyle = FX.rgba(C.light, .18 * a); c.beginPath(); c.ellipse(px, py, R * 1.15, R * .85, 0, 0, FX.TAU); c.fill(); c.stroke(); c.fillStyle = FX.rgba('#ffffff', .9 * a); c.beginPath(); c.arc(px - R * .4, py - R * .3, R * .22, 0, FX.TAU); c.fill(); } };
 
 W.perch = (c, d, f) => {   // the diver's own rock, low on the left, and the ledge under it
-  W.leaves(c, f, d.t ?? 0, [[620, 1720, 22, 230, 12, .16]]); W.floor(c, d, f);
+  W.leaves(c, f, d.t ?? 0, [[620, 1720, 22, 230, 12, .16]]); if (!d.only) W.floor(c, d, f);
   c.drawImage(W.layer('perch', f, 780, 760, g => { W.boulder(g, [[-40, 860], [-40, 90], [70, 60], [180, 84], [300, 74], [400, 140], [470, 240], [520, 360], [590, 480], [660, 610], [700, 860]], 31, { mist: .05 }); }), -60, 1210, 780, 760);
 };
 

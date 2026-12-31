@@ -177,11 +177,5 @@
   "https://spark.iop.org/snells-window",
   "https://en.wikipedia.org/wiki/Snell%27s_window",
   "https://www.spearfactor.com/post/how-to-stalk-fish-the-approach-the-stop-and-the-shot"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "bb7ea8eae6746750"
- }
+ ]
 }

@@ -229,11 +229,5 @@
  "sources": [
   "https://dosits.org/animals/sound-reception/how-do-fish-hear/",
   "https://fishing.info/species/fish-facts/do-fish-hear/"
- ],
- "fact_check": {
-  "result": "pass",
-  "date": "2026-12-31",
-  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
-  "words": "e87816776226e32d"
- }
+ ]
 }
