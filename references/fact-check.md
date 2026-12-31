@@ -26,3 +26,12 @@ Anything `disputed`, anything about safety, and anything only found on forums. S
 
 ## Report to the owner
 One line a video: pass or fail, the weakest point, and what was changed.
+
+## Second look, always (rule since 31 December 2026)
+Before a video is scheduled, every claim gets a second search that tries to prove it WRONG, not right:
+1. Search for the opposite ("divers can hear direction underwater", not only "cannot").
+2. Ask what the real cause is. The mask does not make fish look bigger, the water does.
+3. Check absolute words: can't, never, always, everywhere, all. Use can, often, many, hard to, unless the source says otherwise.
+4. Check numbers against the study itself. An optical maximum is "up to".
+5. If two good sources disagree, say so in the video or leave the claim out.
+Lines this caught on 31 December: "your mask makes it bigger", "3 metres is really 4", "you can't tell where the boat is", "he becomes a she".

@@ -107,7 +107,6 @@
       const p = s.phrases.findLast(q => q.show != null && t >= q.t0 - (q === s.phrases[0] ? 9 : 0)); if (p && p.show && t < p.t1) { const k = 1, sub = s.options_at != null && t >= s.options_at; words(c, p.show, s.rewind && t < 1.05 ? 290 : 80, (sub || last ? y : 286), s.size ?? (sub ? 80 : 98), { a: k, dark, width: right, max: dark ? 5 : 3 }); }
       if (s.label) { c.save(); c.font = '700 30px ' + FONT; c.fillStyle = FX.rgba(W.col('second'), .9); c.fillText(s.label, 80, 1240); c.restore(); }
       if (o.cover) { c.fillStyle = FX.lin(c, 0, 0, 0, 1920, [0, FX.rgba(W.col('deep'), .55)], [.55, FX.rgba(W.col('deep'), 0)]); c.fillRect(0, 0, 1080, 1920); }
-      const fade = s.type === 'surface' && !s.settled ? 1 - seg(t, 0, .25) : 0; if (fade > 0) { c.fillStyle = FX.rgba(W.col('lit'), fade); c.fillRect(0, 0, 1080, 1920); }
       c.restore(); },
     cover(c, T, text) { const s = this.tl.shots.findLast(q => T >= q.start - 1e-6), keep = { o: s.options_at, p: s.prompt_at, ph: s.phrases }; s.options_at = s.prompt_at = null; s.phrases = []; const air = S.air; S.air = null; this.draw(c, T, { cover: 1 }); S.air = air; s.options_at = keep.o; s.prompt_at = keep.p; s.phrases = keep.ph; words(c, text, 80, 430, 132, { width: 940, max: 2 }); }   // sits inside the square the profile grid shows
   };

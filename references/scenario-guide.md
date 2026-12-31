@@ -109,3 +109,9 @@ Holes with fish inside, posidonia, foam, drop-offs, torch, grouper, sea bass, am
 ## Scenes added on 30 December 2026
 `hero` one big fish (`px` size, `yaw`, `ear`, `line`, `stat`, `tags`) · `duo` two fish to scale · `colour` colour lost with depth · `mask` looks and is, through a mask · `gap` distance looks and is · `follow` two divers and a school · `boat` sound, float and flag · `bars` compare numbers · `window` the sky from below · `thermo` warm and cold water · `flash` hidden fish that flashes · `plates` mirrors in the skin · `grow` size and age · `water` clear and green (`life` adds fish) · `plankton` · `days` distance over time.
 Never use the key `size` for a fish: it sets the size of the text.
+
+## Steady picture (rule since 31 December 2026)
+- The same water in two shots keeps exactly the same background. No zoom, slide, flash or blink at the cut. Only the fish and divers change over, softly.
+- Another place (the eye, the mask, the surface, looking up) is a clean cut.
+- Words appear at once, without moving.
+- Two shots of the same scene go on from where the first one stopped (`SCENES_CARRY`).

@@ -3,7 +3,7 @@
  "language": "en",
  "id": "SL-010",
  "slug": "where-is-the-boat",
- "title": "You hear a boat. You don't know where it is",
+ "title": "You hear a boat, but it's hard to tell where",
  "format": "science",
  "topic": "safety",
  "hook": "myth_statement",
@@ -34,7 +34,7 @@
    ],
    "say": [
     {
-     "v": "You hear a boat, but you can't tell where it is.",
+     "v": "You hear a boat, but it's hard to tell where.",
      "s": "You hear a boat.\n*Where is it?*"
     }
    ]
@@ -113,7 +113,7 @@
     [
      "Gap underwater",
      0.23,
-     "almost gone",
+     "4 times smaller",
      "p1+1.6"
     ]
    ],
@@ -133,7 +133,7 @@
      "s": "The gap *between your ears*"
     },
     {
-     "v": "That tells you the direction. Underwater, the gap almost disappears.",
+     "v": "That tells you the direction. Underwater, that gap is four times smaller.",
      "s": "That gap *is the direction*"
     }
    ]
@@ -144,8 +144,8 @@
    "guess": 0,
    "say": [
     {
-     "v": "So the boat seems to be everywhere.",
-     "s": "So it seems to be\n*everywhere*"
+     "v": "So the boat can seem to be everywhere.",
+     "s": "It can seem to be\n*everywhere*"
     }
    ]
   },
@@ -207,7 +207,7 @@
    "float": true,
    "say": [
     {
-     "v": "Your ears say it's there. They can't say where.",
+     "v": "Your ears say it's there. Don't trust them on where.",
      "s": "You hear *it*,\nnot *where* it is"
     }
    ]
@@ -224,7 +224,7 @@
    ]
   }
  ],
- "caption": "You hear a boat, but you can't tell where it is.\n\nSound moves more than four times faster in water than in air.\nThe tiny delay between your two ears, which tells you the direction, almost disappears.\nSo use a float and a flag, stay close to them, and let your buddy watch the surface.\n\nSend this to everyone you dive with.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat was your closest call with a boat?\n\n#spearfishing #freediving #pescasub #divesafety #spearline",
+ "caption": "You hear a boat, but it's hard to tell where.\n\nSound moves more than four times faster in water than in air.\nThe tiny delay between your two ears, which tells you the direction, gets about four times smaller.\nTrained divers can still place some sounds, but nobody should bet on it.\nSo use a float and a flag, stay close to them, and let your buddy watch the surface.\n\nSend this to everyone you dive with.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat was your closest call with a boat?\n\n#spearfishing #freediving #pescasub #divesafety #spearline",
  "pinned_comment": "What do you do to make boats see you? Your answer could help someone here.",
  "claims": [
   "C31",
@@ -233,13 +233,12 @@
  "sources": [
   "https://www.sciencedaily.com/releases/2022/05/220524100521.htm",
   "https://www.researchgate.net/publication/224556935_Enabling_Humans_to_Hear_the_Direction_of_Sounds_Underwater-_Experiments_and_Preliminary_Results",
-  "https://reefwander.com/guides/hearing-underwater/"
+  "https://acousticstoday.org/issues/2022AT/Spring2022/files/basic-html/page27.html"
  ],
  "fact_check": {
   "result": "pass",
-  "date": "2026-12-30",
-  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
-  "words": "229bc140d1949d10"
- },
- "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "04a91e657909d385"
+ }
 }

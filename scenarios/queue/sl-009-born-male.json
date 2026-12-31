@@ -120,8 +120,8 @@
      "s": "Somewhere past *30 cm*"
     },
     {
-     "v": "he becomes a she.",
-     "s": "*he becomes she*"
+     "v": "many of them turn female.",
+     "s": "many *turn female*"
     }
    ]
   },
@@ -269,7 +269,7 @@
    ]
   }
  ],
- "caption": "This big gilthead was probably a male once.\n\nMost gilthead seabream start as males, at about 20 to 30 cm.\nLater, usually past 30 cm and around the third year, they become females.\nA female can lay 20,000 to 80,000 eggs a day, for up to four months.\n\nSend this to the buddy who only wants the biggest one.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat do you call this fish where you dive?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
+ "caption": "This big gilthead was probably a male once.\n\nMost gilthead seabream start as males, at about 20 to 30 cm.\nLater, usually past 30 cm and around the third year, many of them become females.\nA female can lay 20,000 to 80,000 eggs a day, for up to four months.\n\nSend this to the buddy who only wants the biggest one.\n\nNever dive alone. Check your local sizes, seasons and rules.\n\nWhat do you call this fish where you dive?\n\n#spearfishing #freediving #pescasub #dorada #spearline",
  "pinned_comment": "Orata, dorada, tsipoura, orada, dourada... what is it called on your coast?",
  "claims": [
   "C29",
@@ -282,9 +282,8 @@
  ],
  "fact_check": {
   "result": "pass",
-  "date": "2026-12-30",
-  "note": "Each spoken fact compared with the sources in the file on 2026-12-30. Not checked by an experienced diver.",
-  "words": "d3a6ff598aa4c244"
- },
- "audited_by": "channel owner, by standing instruction in chat on 2026-12-30 to auto-approve and post (video not watched first, facts not checked by an experienced diver)"
+  "date": "2026-12-31",
+  "note": "Second look on 2026-12-31: searched for evidence against each riskier claim (mask, distance, boat sound, sex change, diver recognition, thermocline). Not checked by an experienced diver.",
+  "words": "5424c5dcf36a6dce"
+ }
 }
